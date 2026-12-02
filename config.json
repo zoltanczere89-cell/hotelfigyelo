@@ -1,6 +1,11 @@
 {
-  "cities": ["Budapest"],
+  "cities": ["Croatia", "Greece", "Italy", "Spain", "Portugal", "Cyprus", "Montenegro", "Turkey",
+             "Austria", "Germany", "Switzerland", "France", "Monaco", "United Kingdom", "Iceland",
+             "Lake Balaton", "Heviz", "Zalakaros", "Buk", "Sarvar", "Sopron", "Eger", "Matra",
+             "Tokaj", "Szeged", "Pecs", "Gyula"],
   "max_price_per_night": 50000,
+  "min_discount": 0.2,
+  "min_rating": "4.5+",
   "adults": 2,
   "child_ages": [3, 6],
   "min_nights": 3,

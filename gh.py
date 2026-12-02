@@ -60,7 +60,7 @@ def _visible(pg, text):
     return pg.locator("button:visible", has_text=re.compile(rf"^\s*{text}\s*$"))
 
 
-async def build_template(pg: Page, city: str, adults: int, child_ages: list[int], ci: date, co: date) -> str:
+async def build_template(pg: Page, city: str, adults: int, child_ages: list[int], ci: date, co: date, min_rating: str = "") -> str:
     """Egyszer végigkattintja a szűrőket, és visszaadja a beállított URL-t."""
     await _load(pg, BASE.format(q=urllib.parse.quote(f"hotels in {city}")))
     # dátum
@@ -104,6 +104,14 @@ async def build_template(pg: Page, city: str, adults: int, child_ages: list[int]
             await pg.get_by_role("checkbox", name=re.compile(n)).first.check()
         await pg.keyboard.press("Escape")
     await pg.wait_for_load_state("networkidle")
+    # vendégértékelés
+    if min_rating:
+        await pg.get_by_role("button", name=re.compile("^Guest rating")).first.click()
+        await pg.wait_for_timeout(600)
+        await pg.get_by_role("radio", name=re.compile(re.escape(min_rating))).first.click()
+        await pg.wait_for_load_state("networkidle")
+        await pg.keyboard.press("Escape")
+        await pg.wait_for_timeout(600)
     # legolcsóbb elöl
     await pg.get_by_role("button", name=re.compile("^Sort by")).first.click()
     await pg.wait_for_timeout(600)

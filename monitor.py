@@ -12,19 +12,26 @@ STATE = ROOT / "state"
 STATE.mkdir(exist_ok=True)
 
 
-def load(name, default):
-    f = STATE / name
+def load(city, name, default):
+    f = STATE / city / name
     return json.loads(f.read_text()) if f.exists() else default
 
 
-def save(name, data):
-    (STATE / name).write_text(json.dumps(data, ensure_ascii=False, indent=1))
+def save(city, name, data):
+    (STATE / city).mkdir(parents=True, exist_ok=True)
+    (STATE / city / name).write_text(json.dumps(data, ensure_ascii=False, indent=1))
+
+
+def baseline(prices):
+    v = sorted(prices.values())
+    return v[len(v) // 2] if len(v) >= 5 else None
 
 
 def notify(items):
     lines = [f"{i['hotel']} ({i['city']}): {i['checkin']} → {i['checkout']}, {i['nights']} éj, "
-             f"{i['price']:,} Ft/éj".replace(",", " ") for i in items]
-    title = f"Hotel ár {CFG['max_price_per_night']:,} Ft alatt: {len(items)} találat".replace(",", " ")
+             f"{i['price']:,} Ft/éj".replace(",", " ") + (f" (-{i['discount']}%)" if i.get("discount") else "")
+             for i in items]
+    title = f"Hotel akcio: {len(items)} talalat"
     body = "\n".join(lines)
     topic = os.environ.get("NTFY_TOPIC")
     if topic:
@@ -47,14 +54,14 @@ async def run_city(pg, city, days_limit=None):
     today = date.today()
     start = today + timedelta(days=CFG["window_start_days"])
     end = today + timedelta(days=CFG["window_end_days"])
-    templates = load("templates.json", {})
-    if city not in templates:
-        templates[city] = await gh.build_template(pg, city, CFG["adults"], CFG["child_ages"], start, start + timedelta(days=1))
-        save("templates.json", templates)
-    tpl = templates[city]
+    tpl = load(city, "template.json", None)
+    if not tpl:
+        tpl = await gh.build_template(pg, city, CFG["adults"], CFG["child_ages"], start, start + timedelta(days=1),
+                                      CFG.get("min_rating", ""))
+        save(city, "template.json", tpl)
 
     # 1) 1 éjszakás árak minden napra
-    nightly = load(f"nightly_{city}.json", {})  # hotel -> {date: price}
+    nightly = load(city, "nightly.json", {})  # hotel -> {date: price}
     days = [start + timedelta(days=i) for i in range((end - start).days + 1)]
     if days_limit:
         days = days[:days_limit]
@@ -73,24 +80,29 @@ async def run_city(pg, city, days_limit=None):
     for h in nightly.values():
         for k in [k for k in h if k < cutoff]:
             del h[k]
-    save(f"nightly_{city}.json", nightly)
+    save(city, "nightly.json", nightly)
 
     # 2) 3-7 éjszakás kombinációk kiszámolása
     limit = CFG["max_price_per_night"]
+    disc = 1 - CFG.get("min_discount", 0)
+    base = {h: baseline(p) for h, p in nightly.items()}
     cands = {}
     for hotel, prices in nightly.items():
+        if disc < 1 and not base[hotel]:
+            continue
+        cap = min(limit, base[hotel] * disc) if disc < 1 else limit
         for d in days:
             for n in range(CFG["min_nights"], CFG["max_nights"] + 1):
                 ks = [(d + timedelta(days=i)).isoformat() for i in range(n)]
                 if all(k in prices for k in ks):
                     avg = sum(prices[k] for k in ks) / n
-                    if avg < limit * CFG.get("precheck_margin", 1.1):
+                    if avg < cap * CFG.get("precheck_margin", 1.1):
                         c = cands.setdefault((d, n), [avg, []])
                         c[0] = min(c[0], avg)
                         c[1].append(hotel)
 
     # 3) ellenőrzés a valódi több éjszakás lekérdezéssel
-    alerted = load("alerted.json", {})
+    alerted = load(city, "alerted.json", {})
     hits = []
     fresh = [(k, v) for k, v in cands.items()
              if any(f"{city}|{h}|{k[0]}|{k[1]}" not in alerted for h in v[1])]
@@ -105,15 +117,19 @@ async def run_city(pg, city, days_limit=None):
             print("hiba", e, file=sys.stderr)
             continue
         for r in res:
-            if r["price"] < limit:
+            b = base.get(r["name"])
+            if disc < 1 and not b:
+                continue
+            if r["price"] < limit and (disc == 1 or r["price"] <= b * disc):
                 key = f"{city}|{r['name']}|{d}|{n}"
                 if key in alerted and alerted[key] <= r["price"]:
                     continue
                 alerted[key] = r["price"]
                 hits.append({"city": city, "hotel": r["name"], "checkin": d.isoformat(), "checkout": co.isoformat(),
-                             "nights": n, "price": r["price"], "url": url})
+                             "nights": n, "price": r["price"], "url": url,
+                             "discount": round(100 * (1 - r["price"] / b)) if b else None})
         await pg.wait_for_timeout(random.randint(1500, 4000))
-    save("alerted.json", {k: v for k, v in alerted.items() if k.split("|")[2] >= today.isoformat()})
+    save(city, "alerted.json", {k: v for k, v in alerted.items() if k.split("|")[2] >= today.isoformat()})
     return hits
 
 
@@ -122,7 +138,17 @@ async def main():
     ap.add_argument("--city")
     ap.add_argument("--days", type=int)
     ap.add_argument("--no-notify", action="store_true")
+    ap.add_argument("--hits-out")
+    ap.add_argument("--notify-from")
+    ap.add_argument("--list", action="store_true")
     a = ap.parse_args()
+    if a.list:
+        print(json.dumps(CFG["cities"], ensure_ascii=False))
+        return
+    if a.notify_from:
+        hits = [h for f in Path(a.notify_from).glob("**/*.json") for h in json.loads(f.read_text())]
+        finish(hits, False)
+        return
     cities = [a.city] if a.city else CFG["cities"]
     hits = []
     async with async_playwright() as p:
@@ -134,12 +160,20 @@ async def main():
             except Exception as e:
                 print("város hiba", c, e, file=sys.stderr)
         await b.close()
+    if a.hits_out:
+        Path(a.hits_out).parent.mkdir(parents=True, exist_ok=True)
+        Path(a.hits_out).write_text(json.dumps(hits, ensure_ascii=False))
+        return
+    finish(hits, a.no_notify)
+
+
+def finish(hits, no_notify):
     hits.sort(key=lambda h: h["price"])
     best = {}
     for h in hits:
         best.setdefault((h["city"], h["hotel"]), h)
     hits = list(best.values())
-    if hits and not a.no_notify:
+    if hits and not no_notify:
         notify(hits[:30])
     elif hits:
         print("\n".join(str(h) for h in hits[:30]))

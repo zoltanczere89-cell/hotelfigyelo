@@ -1,22 +1,59 @@
 name: hotelfigyelo
 on:
   schedule:
-    - cron: "17 5 * * *"
+    - cron: "17 3 * * *"
   workflow_dispatch:
 permissions:
   contents: write
 concurrency: figyelo
 jobs:
-  run:
+  setup:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    outputs:
+      cities: ${{ steps.c.outputs.cities }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        run: echo "cities=$(jq -c .cities config.json)" >> "$GITHUB_OUTPUT"
+  scan:
+    needs: setup
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        city: ${{ fromJson(needs.setup.outputs.cities) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
-      - run: python monitor.py
+      - run: python monitor.py --city "${{ matrix.city }}" --hits-out "hits/${{ matrix.city }}.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: s-${{ strategy.job-index }}
+          path: |
+            state/${{ matrix.city }}
+            hits/
+          if-no-files-found: ignore
+  notify:
+    needs: scan
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          path: .
+          merge-multiple: true
+      - run: python monitor.py --notify-from hits
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
