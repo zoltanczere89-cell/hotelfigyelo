@@ -1,0 +1,130 @@
+"""Google Hotels lekérdezés Playwrighttal."""
+import base64, re, urllib.parse
+from datetime import date
+from playwright.async_api import Page
+
+BASE = "https://www.google.com/travel/search?q={q}&hl=en&gl=hu&curr=HUF"
+PRICE = re.compile(r"^([\d\s  ,]+)\s*HUF$")
+
+
+def _varint(n):
+    out = bytearray()
+    while True:
+        b = n & 0x7F
+        n >>= 7
+        out.append(b | (0x80 if n else 0))
+        if not n:
+            return bytes(out)
+
+
+def _date_msg(d: date):
+    body = b"\x08" + _varint(d.year) + b"\x10" + _varint(d.month) + b"\x18" + _varint(d.day)
+    return body
+
+
+def _date_block(ci: date, co: date):
+    a, b = _date_msg(ci), _date_msg(co)
+    return b"\x0a" + bytes([len(a)]) + a + b"\x12" + bytes([len(b)]) + b + b"\x18" + _varint((co - ci).days)
+
+
+_BLOCK = re.compile(rb"\x0a\x07\x08..\x10.\x18.\x12\x07\x08..\x10.\x18.\x18.", re.S)
+
+
+def patch_url(url: str, ci: date, co: date) -> str:
+    """A sablon URL ts paraméterében kicseréli a dátumokat."""
+    p = urllib.parse.urlparse(url)
+    q = dict(urllib.parse.parse_qsl(p.query))
+    raw = base64.urlsafe_b64decode(q["ts"] + "=" * (-len(q["ts"]) % 4))
+    new, n = _BLOCK.subn(lambda m: _date_block(ci, co), raw, count=1)
+    if n != 1:
+        raise ValueError("ts dátum blokk nem található")
+    # a szülő üzenet hossza nem változik, mert a dátumblokk hossza fix
+    q["ts"] = base64.urlsafe_b64encode(new).decode().rstrip("=")
+    q.pop("ved", None)
+    return urllib.parse.urlunparse(p._replace(query=urllib.parse.urlencode(q)))
+
+
+async def _load(pg: Page, url: str, tries=4):
+    for i in range(tries):
+        await pg.goto(url, wait_until="networkidle")
+        if "consent.google" in pg.url:
+            await pg.get_by_role("button", name="Reject all").first.click()
+            await pg.wait_for_load_state("networkidle")
+        if await pg.get_by_placeholder("Check-in").count():
+            return
+        await pg.wait_for_timeout(5000 * (i + 1))
+    raise RuntimeError("Google oldal nem töltött be")
+
+
+def _visible(pg, text):
+    return pg.locator("button:visible", has_text=re.compile(rf"^\s*{text}\s*$"))
+
+
+async def build_template(pg: Page, city: str, adults: int, child_ages: list[int], ci: date, co: date) -> str:
+    """Egyszer végigkattintja a szűrőket, és visszaadja a beállított URL-t."""
+    await _load(pg, BASE.format(q=urllib.parse.quote(f"hotels in {city}")))
+    # dátum
+    await pg.get_by_placeholder("Check-in").first.click()
+    await pg.wait_for_timeout(700)
+    a = pg.get_by_placeholder("Check-in").last
+    await a.fill(ci.strftime("%b %-d, %Y")); await a.press("Enter")
+    b = pg.get_by_placeholder("Check-out").last
+    await b.fill(co.strftime("%b %-d, %Y")); await b.press("Enter")
+    await pg.wait_for_timeout(500)
+    await _visible(pg, "Done").first.click()
+    await pg.wait_for_load_state("networkidle")
+    # vendégek
+    await pg.get_by_role("button", name=re.compile("Number of travelers")).first.click()
+    await pg.wait_for_timeout(800)
+    cur = int(re.search(r"(\d+)", await pg.locator("[role=dialog]:visible").last.inner_text()).group(1))
+    for _ in range(adults - cur):
+        await pg.get_by_role("button", name="Add adult").click()
+    for _ in range(cur - adults):
+        await pg.get_by_role("button", name="Remove adult").click()
+    for _ in child_ages:
+        await pg.get_by_role("button", name="Add child").click()
+        await pg.wait_for_timeout(400)
+    for i, age in enumerate(child_ages, 1):
+        lb = pg.locator(f"[role=listbox][aria-label='Age of child {i}']").last
+        await lb.wait_for(state="visible", timeout=10000)
+        await lb.click()
+        await pg.wait_for_timeout(400)
+        await pg.locator("[role=option]:visible", has_text=re.compile(rf"^\s*{age}\s*$")).first.click()
+        await pg.wait_for_timeout(1200)
+    await pg.locator("[role=dialog]:visible button:visible", has_text=re.compile(r"^\s*Done\s*$")).first.click()
+    await pg.wait_for_load_state("networkidle")
+    # 4-5 csillag
+    chip = pg.locator("button:visible", has_text="4- or 5-star")
+    if await chip.count():
+        await chip.first.click()
+    else:
+        await pg.get_by_role("button", name=re.compile("^Hotel class")).first.click()
+        await pg.wait_for_timeout(600)
+        for n in ("4-star", "5-star"):
+            await pg.get_by_role("checkbox", name=re.compile(n)).first.check()
+        await pg.keyboard.press("Escape")
+    await pg.wait_for_load_state("networkidle")
+    # legolcsóbb elöl
+    await pg.get_by_role("button", name=re.compile("^Sort by")).first.click()
+    await pg.wait_for_timeout(600)
+    await pg.get_by_role("radio", name=re.compile("Lowest price")).first.click()
+    await pg.wait_for_load_state("networkidle")
+    await pg.wait_for_timeout(1500)
+    if "ts=" not in pg.url:
+        raise RuntimeError("nincs ts a URL-ben")
+    return pg.url
+
+
+async def fetch(pg: Page, url: str) -> list[dict]:
+    """Betölti az URL-t, visszaadja a hoteleket és az éjszakánkénti árat."""
+    await _load(pg, url)
+    await pg.wait_for_timeout(1500)
+    txt = await pg.inner_text("main") if await pg.locator("main").count() else await pg.inner_text("body")
+    m = re.search(r"\d[\d,.K]* results\n", txt)
+    lines = [l.strip() for l in (txt[m.end():] if m else txt).split("\n")]
+    out = []
+    for i, l in enumerate(lines):
+        pm = PRICE.match(l)
+        if pm and i > 0 and lines[i - 1] and lines[i - 1] != "VACATION RENTAL":
+            out.append({"name": lines[i - 1], "price": int(re.sub(r"\D", "", pm.group(1)))})
+    return out
