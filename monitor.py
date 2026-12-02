@@ -35,7 +35,7 @@ def notify(items):
     user, pw = os.environ.get("GMAIL_USER"), os.environ.get("GMAIL_APP_PASSWORD")
     if user and pw:
         msg = EmailMessage()
-        msg["Subject"], msg["From"], msg["To"] = title, user, os.environ.get("MAIL_TO", user)
+        msg["Subject"], msg["From"], msg["To"] = title, user, os.environ.get("MAIL_TO") or user
         msg.set_content("\n\n".join(f"{l}\n{i['url']}" for l, i in zip(lines, items)))
         with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context()) as s:
             s.login(user, pw)
