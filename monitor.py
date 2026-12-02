@@ -27,6 +27,24 @@ def baseline(prices):
     return v[len(v) // 2] if len(v) >= 5 else None
 
 
+def send(title, body, click=None):
+    topic = os.environ.get("NTFY_TOPIC")
+    if topic:
+        h = {"Title": title}
+        if click:
+            h["Click"] = click
+        urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{topic}", data=body.encode(), headers=h), timeout=30)
+    user, pw = os.environ.get("GMAIL_USER"), os.environ.get("GMAIL_APP_PASSWORD")
+    if user and pw:
+        msg = EmailMessage()
+        msg["Subject"], msg["From"], msg["To"] = title, user, os.environ.get("MAIL_TO") or user
+        msg.set_content(body)
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context()) as s:
+            s.login(user, pw)
+            s.send_message(msg)
+    print(title + "\n" + body)
+
+
 def notify(items):
     lines = [f"{i['hotel']} ({i['city']}): {i['checkin']} → {i['checkout']}, {i['nights']} éj, "
              f"{i['price']:,} Ft/éj".replace(",", " ") + (f" (-{i['discount']}%)" if i.get("discount") else "")
@@ -177,6 +195,8 @@ def finish(hits, no_notify):
         notify(hits[:30])
     elif hits:
         print("\n".join(str(h) for h in hits[:30]))
+    elif not no_notify:
+        send("Hotel: ma nincs talalat", f"Ma nincs új ajánlat. Átnézve: {len(CFG['cities'])} hely.")
     else:
         print("nincs új találat")
 
