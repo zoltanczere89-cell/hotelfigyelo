@@ -74,8 +74,18 @@ async def run_city(pg, city, days_limit=None):
     end = today + timedelta(days=CFG["window_end_days"])
     tpl = load(city, "template.json", None)
     if not tpl:
-        tpl = await gh.build_template(pg, city, CFG["adults"], CFG["child_ages"], start, start + timedelta(days=1),
-                                      CFG.get("min_rating", ""))
+        for i in range(4):
+            try:
+                tpl = await gh.build_template(pg, city, CFG["adults"], CFG["child_ages"], start,
+                                              start + timedelta(days=1), CFG.get("min_rating", ""))
+                break
+            except Exception as e:
+                print("sablon hiba, újra", city, i, e, file=sys.stderr)
+                await pg.wait_for_timeout(5000)
+                pg = await (await pg.context.browser.new_context(locale="en-US", viewport={"width": 1280, "height": 900})).new_page()
+                pg.set_default_timeout(60000)
+        else:
+            raise RuntimeError("sablon nem készült el")
         save(city, "template.json", tpl)
 
     # 1) 1 éjszakás árak minden napra
@@ -172,6 +182,7 @@ async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch()
         pg = await (await b.new_context(locale="en-US", viewport={"width": 1280, "height": 900})).new_page()
+        pg.set_default_timeout(60000)
         for c in cities:
             try:
                 hits += await run_city(pg, c, a.days)
