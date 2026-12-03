@@ -94,6 +94,7 @@ async def run_city(pg, city, days_limit=None):
     days = [start + timedelta(days=i) for i in range((end - start).days + 1)]
     if days_limit:
         days = days[:days_limit]
+    got = 0
     for d in days:
         try:
             res = await gh.fetch(pg, gh.patch_url(tpl, d, d + timedelta(days=1)), CFG.get("pages", 1))
@@ -102,9 +103,12 @@ async def run_city(pg, city, days_limit=None):
             continue
         for h in nightly.values():
             h.pop(d.isoformat(), None)
+        got += bool(res)
         for r in res:
             nightly.setdefault(r["name"], {})[d.isoformat()] = r["price"]
         await pg.wait_for_timeout(random.randint(1500, 4000))
+    if not got:
+        raise RuntimeError("egy dátumra sem jött ár")
     cutoff = start.isoformat()
     for h in nightly.values():
         for k in [k for k in h if k < cutoff]:

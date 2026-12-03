@@ -35,6 +35,7 @@ def patch_url(url: str, ci: date, co: date) -> str:
     p = urllib.parse.urlparse(url)
     q = dict(urllib.parse.parse_qsl(p.query))
     raw = base64.urlsafe_b64decode(q["ts"] + "=" * (-len(q["ts"]) % 4))
+    raw = re.sub(rb"\x3a\x03[A-Z]{3}", b"\x3a\x03HUF", raw)  # pénznem mindig forint
     new, n = _BLOCK.subn(lambda m: _date_block(ci, co), raw, count=1)
     if n != 1:
         raise ValueError("ts dátum blokk nem található")
