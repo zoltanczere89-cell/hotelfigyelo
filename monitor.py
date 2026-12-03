@@ -175,8 +175,10 @@ async def main():
         print(json.dumps(CFG["cities"], ensure_ascii=False))
         return
     if a.notify_from:
-        hits = [h for f in Path(a.notify_from).glob("**/*.json") for h in json.loads(f.read_text())]
-        finish(hits, False)
+        files = list(Path(a.notify_from).glob("**/*.json"))
+        hits = [h for f in files for h in json.loads(f.read_text())]
+        done = {f.stem for f in files}
+        finish(hits, False, len(done), [c for c in CFG["cities"] if c not in done])
         return
     cities = [a.city] if a.city else CFG["cities"]
     hits = []
@@ -184,20 +186,24 @@ async def main():
         b = await p.chromium.launch()
         pg = await (await b.new_context(locale="en-US", viewport={"width": 1280, "height": 900})).new_page()
         pg.set_default_timeout(60000)
+        failed = []
         for c in cities:
             try:
                 hits += await run_city(pg, c, a.days)
             except Exception as e:
+                failed.append(c)
                 print("város hiba", c, e, file=sys.stderr)
         await b.close()
     if a.hits_out:
+        if failed:
+            sys.exit(1)
         Path(a.hits_out).parent.mkdir(parents=True, exist_ok=True)
         Path(a.hits_out).write_text(json.dumps(hits, ensure_ascii=False))
         return
     finish(hits, a.no_notify)
 
 
-def finish(hits, no_notify):
+def finish(hits, no_notify, done=None, failed=()):
     hits.sort(key=lambda h: h["price"])
     best = {}
     for h in hits:
@@ -208,7 +214,10 @@ def finish(hits, no_notify):
     elif hits:
         print("\n".join(str(h) for h in hits[:30]))
     elif not no_notify:
-        send("Hotel: ma nincs talalat", f"Ma nincs új ajánlat. Átnézve: {len(CFG['cities'])} hely.")
+        body = f"Ma nincs új ajánlat. Átnézve: {done}/{len(CFG['cities'])} hely."
+        if failed:
+            body += "\nNem sikerült: " + ", ".join(failed)
+        send("Hotel: ma nincs talalat", body)
     else:
         print("nincs új találat")
 

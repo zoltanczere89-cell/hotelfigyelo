@@ -42,7 +42,7 @@ jobs:
           if-no-files-found: ignore
   notify:
     needs: scan
-    if: always()
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
