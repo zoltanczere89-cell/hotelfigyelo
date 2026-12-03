@@ -10,6 +10,7 @@ ROOT = Path(__file__).parent
 CFG = json.loads((ROOT / "config.json").read_text())
 STATE = ROOT / "state"
 STATE.mkdir(exist_ok=True)
+(ROOT / "debug").mkdir(exist_ok=True)
 
 
 def load(city, name, default):

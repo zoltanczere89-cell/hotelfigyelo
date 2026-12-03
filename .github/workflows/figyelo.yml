@@ -38,6 +38,7 @@ jobs:
           path: |
             state/${{ matrix.city }}
             hits/
+            debug/
           if-no-files-found: ignore
   notify:
     needs: scan

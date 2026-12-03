@@ -81,12 +81,20 @@ async def build_template(pg: Page, city: str, adults: int, child_ages: list[int]
         await pg.get_by_role("button", name="Add adult").click()
     for _ in range(cur - adults):
         await pg.get_by_role("button", name="Remove adult").click()
-    for _ in child_ages:
-        await pg.get_by_role("button", name="Add child").click()
-        await pg.wait_for_timeout(400)
+    for n in range(1, len(child_ages) + 1):
+        want = pg.locator(f"[role=listbox][aria-label='Age of child {n}']:visible")
+        for _ in range(5):
+            if await want.count():
+                break
+            await pg.get_by_role("button", name="Add child").click()
+            await pg.wait_for_timeout(1000)
     for i, age in enumerate(child_ages, 1):
-        lb = pg.locator(f"[role=listbox][aria-label='Age of child {i}']").last
-        await lb.wait_for(state="visible", timeout=10000)
+        lb = pg.locator(f"[role=listbox][aria-label='Age of child {i}']:visible").first
+        try:
+            await lb.wait_for(state="visible", timeout=20000)
+        except Exception:
+            await pg.screenshot(path=f"debug/{city}.png", full_page=True)
+            raise
         await lb.click()
         await pg.wait_for_timeout(400)
         await pg.locator("[role=option]:visible", has_text=re.compile(rf"^\s*{age}\s*$")).first.click()
