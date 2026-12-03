@@ -131,11 +131,7 @@ async def build_template(pg: Page, city: str, adults: int, child_ages: list[int]
     return pg.url
 
 
-async def fetch(pg: Page, url: str) -> list[dict]:
-    """Betölti az URL-t, visszaadja a hoteleket és az éjszakánkénti árat."""
-    await _load(pg, url)
-    await pg.wait_for_timeout(1500)
-    txt = await pg.inner_text("main") if await pg.locator("main").count() else await pg.inner_text("body")
+def _parse(txt):
     m = re.search(r"\d[\d,.K]* results\n", txt)
     lines = [l.strip() for l in (txt[m.end():] if m else txt).split("\n")]
     out = []
@@ -144,3 +140,32 @@ async def fetch(pg: Page, url: str) -> list[dict]:
         if pm and i > 0 and lines[i - 1] and lines[i - 1] != "VACATION RENTAL":
             out.append({"name": lines[i - 1], "price": int(re.sub(r"\D", "", pm.group(1)))})
     return out
+
+
+async def _text(pg):
+    return await pg.inner_text("main") if await pg.locator("main").count() else await pg.inner_text("body")
+
+
+async def fetch(pg: Page, url: str, pages: int = 1) -> list[dict]:
+    """Betölti az URL-t, és lapozva visszaadja a hoteleket és az éjszakánkénti árat."""
+    await _load(pg, url)
+    await pg.wait_for_timeout(1500)
+    seen = {}
+    for p in range(pages):
+        txt = await _text(pg)
+        for r in _parse(txt):
+            seen.setdefault(r["name"], r)
+        if p == pages - 1:
+            break
+        nxt = pg.locator("button:visible", has_text=re.compile(r"^\s*Next\s*$"))
+        if not await nxt.count():
+            break
+        mark = re.search(r"Showing results [\d,]+ - [\d,]+", txt)
+        await nxt.first.click()
+        for _ in range(20):
+            await pg.wait_for_timeout(500)
+            m2 = re.search(r"Showing results [\d,]+ - [\d,]+", await _text(pg))
+            if m2 and (not mark or m2.group(0) != mark.group(0)):
+                break
+        await pg.wait_for_timeout(800)
+    return list(seen.values())

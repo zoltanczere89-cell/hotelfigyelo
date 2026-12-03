@@ -96,7 +96,7 @@ async def run_city(pg, city, days_limit=None):
         days = days[:days_limit]
     for d in days:
         try:
-            res = await gh.fetch(pg, gh.patch_url(tpl, d, d + timedelta(days=1)))
+            res = await gh.fetch(pg, gh.patch_url(tpl, d, d + timedelta(days=1)), CFG.get("pages", 1))
         except Exception as e:
             print("hiba", city, d, e, file=sys.stderr)
             continue
@@ -141,7 +141,7 @@ async def run_city(pg, city, days_limit=None):
         co = d + timedelta(days=n)
         url = gh.patch_url(tpl, d, co)
         try:
-            res = await gh.fetch(pg, url)
+            res = await gh.fetch(pg, url, CFG.get("pages", 1))
         except Exception as e:
             print("hiba", e, file=sys.stderr)
             continue
