@@ -202,7 +202,7 @@ async def run_city(pg, city, days_limit=None):
                 alerted[key] = r["price"]
                 hits.append({"city": city, "hotel": r["name"], "checkin": d.isoformat(), "checkout": co.isoformat(),
                              "nights": n, "price": r["price"], "url": r.get("link") or url,
-                             "discount": round(100 * (1 - r["price"] / b)) if b else None, "flight": fl})
+                             "discount": round(100 * (1 - r["price"] / b)) if b else None, "median": b, "flight": fl})
         await pg.wait_for_timeout(random.randint(1500, 4000))
     save(city, "alerted.json", {k: v for k, v in alerted.items() if k.split("|")[2] >= today.isoformat()})
     return hits
@@ -249,12 +249,31 @@ async def main():
     finish(hits, a.no_notify)
 
 
+def write_feed(hits, path=Path("deals.json")):
+    """Az app akciólistája: a régi, még érvényes akciók + a mai újak. Nyilvános, csak hotel- és árinfó."""
+    today = date.today().isoformat()
+    old = json.loads(path.read_text()) if path.exists() else []
+    new = []
+    for h in hits:
+        f = h.get("flight") or {}
+        new.append({"hotel": h["hotel"], "place": h["city"], "checkin": h["checkin"], "nights": h["nights"],
+                    "perNight": h["price"], "median": h.get("median") or h["price"], "link": h["url"],
+                    "flight": f.get("price"), "airline": f.get("airline"), "airport": f.get("airport"),
+                    "total": h["price"] * h["nights"] + f["price"] if f.get("price") else None,
+                    "found": today})
+    keep = {(d["hotel"], d["checkin"]): d for d in old if d["checkin"] > today}
+    keep.update({(d["hotel"], d["checkin"]): d for d in new})
+    feed = sorted(keep.values(), key=lambda d: d["perNight"])[:150]
+    path.write_text(json.dumps(feed, ensure_ascii=False, indent=1))
+
+
 def finish(hits, no_notify, done=None, failed=()):
     hits.sort(key=lambda h: h["price"])
     best = {}
     for h in hits:
         best.setdefault((h["city"], h["hotel"]), h)
     hits = list(best.values())
+    write_feed(hits)
     if hits and not no_notify:
         notify(hits[:30])
     elif hits:
