@@ -1,0 +1,23 @@
+{
+ "Il Chiostro Appartamenti e Suites": [],
+ "Antico Podere San Francesco": null,
+ "Futura room & relax bed and breakfast": [],
+ "Giomici Castle": [],
+ "Manzoni 46- Ospitalità Siciliana": [],
+ "Mercure Rimini Lungomare": [
+  [
+   6,
+   "RMI",
+   {
+    "name": "Federico Fellini International Airport",
+    "lat": 44.020024,
+    "lon": 12.612198,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Cuturissi Hospitality & Wellness - Ragusa Ibla": [],
+ "Charm Airport": []
+}

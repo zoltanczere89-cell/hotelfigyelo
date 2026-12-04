@@ -1,0 +1,32 @@
+{
+ "Sleep Inn Hotel": [],
+ "INNSiDE by Meliá Dresden": [],
+ "Parkhotel Oberhausen": [
+  [
+   26,
+   "DUS",
+   {
+    "name": "Düsseldorf Airport",
+    "lat": 51.289501,
+    "lon": 6.76678,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   51,
+   "DTM",
+   {
+    "name": "Dortmund Airport",
+    "lat": 51.518299,
+    "lon": 7.61224,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Quartier 5": [],
+ "Lakeside Resort Michaela": []
+}

@@ -1,0 +1,144 @@
+{
+ "Allure Central Boutique Hotel": [
+  [
+   12,
+   "PVK",
+   {
+    "name": "Aktion National Airport",
+    "lat": 38.925499,
+    "lon": 20.765301,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Veneziano Boutique Hotel": [
+  [
+   5,
+   "HER",
+   {
+    "name": "Heraklion International Nikos Kazantzakis Airport",
+    "lat": 35.339699,
+    "lon": 25.1803,
+    "from": [
+     "DEB"
+    ]
+   }
+  ]
+ ],
+ "Perinthos Hotel": [
+  [
+   25,
+   "SKG",
+   {
+    "name": "Thessaloniki Macedonia International Airport",
+    "lat": 40.51928,
+    "lon": 22.970009,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Chios City Inn": [],
+ "Neapolis 1897 Boutique Hotel": [
+  [
+   19,
+   "ATH",
+   {
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "lat": 37.936401,
+    "lon": 23.9445,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "OMNIA Pagrati by The Omnia Collection": [
+  [
+   17,
+   "ATH",
+   {
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "lat": 37.936401,
+    "lon": 23.9445,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Parea Athens": [
+  [
+   21,
+   "ATH",
+   {
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "lat": 37.936401,
+    "lon": 23.9445,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Heliotrope Hotel": [],
+ "Elliot Neapoli, Athens": [
+  [
+   19,
+   "ATH",
+   {
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "lat": 37.936401,
+    "lon": 23.9445,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Bob W Athens Eolou": [
+  [
+   20,
+   "ATH",
+   {
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "lat": 37.936401,
+    "lon": 23.9445,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Zenith Premium Suites": [
+  [
+   13,
+   "SKG",
+   {
+    "name": "Thessaloniki Macedonia International Airport",
+    "lat": 40.51928,
+    "lon": 22.970009,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Connect Suites": [
+  [
+   20,
+   "ATH",
+   {
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "lat": 37.936401,
+    "lon": 23.9445,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
+}

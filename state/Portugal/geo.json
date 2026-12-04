@@ -1,0 +1,148 @@
+{
+ "Oporto Maison Alves da Veiga": null,
+ "Casa Da Padeira": [],
+ "TOP Porto - Amazing Stays": [
+  [
+   13,
+   "OPO",
+   {
+    "name": "Francisco de Sá Carneiro Airport",
+    "lat": 41.2481002808,
+    "lon": -8.68138980865,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Oporto Maison Anselmo": null,
+ "Casanova Farmhouse": [
+  [
+   39,
+   "OPO",
+   {
+    "name": "Francisco de Sá Carneiro Airport",
+    "lat": 41.2481002808,
+    "lon": -8.68138980865,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Jardim do Vau": [
+  [
+   54,
+   "FAO",
+   {
+    "name": "Faro - Gago Coutinho International Airport",
+    "lat": 37.015909,
+    "lon": -7.970939,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Pestana Alvor Park": [
+  [
+   56,
+   "FAO",
+   {
+    "name": "Faro - Gago Coutinho International Airport",
+    "lat": 37.015909,
+    "lon": -7.970939,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "PÁTIO Ecolodge": [],
+ "Placid Village": [
+  [
+   44,
+   "FAO",
+   {
+    "name": "Faro - Gago Coutinho International Airport",
+    "lat": 37.015909,
+    "lon": -7.970939,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Casa do Pátio by Shiadu": [
+  [
+   8,
+   "LIS",
+   {
+    "name": "Lisbon Humberto Delgado Airport",
+    "lat": 38.7813,
+    "lon": -9.13592,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Alto do Forte": [
+  [
+   17,
+   "LIS",
+   {
+    "name": "Lisbon Humberto Delgado Airport",
+    "lat": 38.7813,
+    "lon": -9.13592,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Boavista Golf & Spa Resort": [],
+ "Quinta Salinas": [
+  [
+   34,
+   "FAO",
+   {
+    "name": "Faro - Gago Coutinho International Airport",
+    "lat": 37.015909,
+    "lon": -7.970939,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "São Brás do Regedouro - Turismo na Aldeia": [],
+ "bnapartments Palácio": [
+  [
+   12,
+   "OPO",
+   {
+    "name": "Francisco de Sá Carneiro Airport",
+    "lat": 41.2481002808,
+    "lon": -8.68138980865,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Pur Oporto Boutique by actahotels": [
+  [
+   12,
+   "OPO",
+   {
+    "name": "Francisco de Sá Carneiro Airport",
+    "lat": 41.2481002808,
+    "lon": -8.68138980865,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
+}

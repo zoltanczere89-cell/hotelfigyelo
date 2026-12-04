@@ -1,0 +1,37 @@
+{
+ "Appart-Hôtel Clément Ader": [
+  [
+   7,
+   "TLS",
+   {
+    "name": "Toulouse-Blagnac Airport",
+    "lat": 43.629101,
+    "lon": 1.36382,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Château le Clos de la Ribaudière": [],
+ "Domaine SEASONOVA Saâne et Mer - Quiberville-sur-Mer": [],
+ "Hôtel Mercure Arras Centre Gare": [],
+ "Unique Hôtels & Résidences & Spa": [
+  [
+   45,
+   "NCE",
+   {
+    "name": "Nice-Côte d'Azur Airport",
+    "lat": 43.658401,
+    "lon": 7.21587,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Area De Kervallon": [],
+ "Whaka Lodge, Luxury Camp": null,
+ "Domaine de Diane": [],
+ "Mercure Agen Centre": []
+}

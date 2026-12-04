@@ -1,0 +1,43 @@
+{
+ "Hotel Del Medio": [
+  [
+   30,
+   "TGD",
+   {
+    "name": "Podgorica Airport / Podgorica Golubovci Airbase",
+    "lat": 42.359402,
+    "lon": 19.2519,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Casa di Pino EcoLodge Hotel": [],
+ "Hotel Dapcevic": [
+  [
+   28,
+   "TGD",
+   {
+    "name": "Podgorica Airport / Podgorica Golubovci Airbase",
+    "lat": 42.359402,
+    "lon": 19.2519,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   57,
+   "DBV",
+   {
+    "name": "Dubrovnik Ruđer Bošković Airport",
+    "lat": 42.562247,
+    "lon": 18.265543,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
+}

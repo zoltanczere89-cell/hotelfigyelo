@@ -1,0 +1,17 @@
+{
+ "Courtyard Long Beach": [
+  [
+   49,
+   "LCA",
+   {
+    "name": "Larnaca International Airport",
+    "lat": 34.875099,
+    "lon": 33.624901,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "Líbere Córdoba Tendillas": null,
+ "Apartamentos Martalia Arenal": null,
+ "Shambhala Fuerteventura": [
+  [
+   17,
+   "FUE",
+   {
+    "name": "Fuerteventura Airport",
+    "lat": 28.4527,
+    "lon": -13.8638,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   44,
+   "ACE",
+   {
+    "name": "César Manrique-Lanzarote Airport",
+    "lat": 28.945499,
+    "lon": -13.6052,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Suites La Posada De Pilar Cordoba": [],
+ "Santa Rita Rita B&Boutique Alojamientos": [],
+ "Iberostar Waves Royal Andalus": [],
+ "Líbere Bilbao Ledesma": [
+  [
+   5,
+   "BIO",
+   {
+    "name": "Bilbao Airport",
+    "lat": 43.301102,
+    "lon": -2.91061,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "B48 Abando": [
+  [
+   5,
+   "BIO",
+   {
+    "name": "Bilbao Airport",
+    "lat": 43.301102,
+    "lon": -2.91061,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "BiBo Suites Gran Vía": null,
+ "Mon Suites Jardín de Ayora": null,
+ "Alpujarra Secret by eme hoteles": null,
+ "Hotel RH Vinaròs Aura": [
+  [
+   43,
+   "CDT",
+   {
+    "name": "Castellón-Costa Azahar Airport",
+    "lat": 40.213889,
+    "lon": 0.073333,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Desde la Judería": [],
+ "Suites Casa de las Columnas": null,
+ "Alojamientos Rurales la Loma": null,
+ "Medina Qurtuba": [],
+ "Corrada de Torales": null,
+ "Boutique Hotel Luna Granada Centro": [],
+ "Numa Granada Vega": [],
+ "Eurostars Vila de Allariz Hotel & Balneario": []
+}
