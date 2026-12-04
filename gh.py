@@ -4,6 +4,7 @@ from datetime import date
 from playwright.async_api import Page
 
 BASE = "https://www.google.com/travel/search?q={q}&hl=en&gl=hu&curr=HUF"
+NOT_HOTEL = re.compile(r"\b(apartments?|apartman\w*|apts?|aparthotel|villas?|studios?|rooms|guest ?house|house|home|hostel|b&b|bnb|residences?|flats?|cottage|chalet|camping|pension|vendégház|panzió)\b", re.I)
 PRICE = re.compile(r"^([\d\s  ,]+)\s*HUF$")
 
 
@@ -138,7 +139,8 @@ def _parse(txt):
     out = []
     for i, l in enumerate(lines):
         pm = PRICE.match(l)
-        if pm and i > 0 and lines[i - 1] and lines[i - 1] != "VACATION RENTAL":
+        if pm and i > 0 and lines[i - 1] and lines[i - 1] != "VACATION RENTAL" \
+                and not NOT_HOTEL.search(lines[i - 1]):
             out.append({"name": lines[i - 1], "price": int(re.sub(r"\D", "", pm.group(1)))})
     return out
 
@@ -154,7 +156,10 @@ async def fetch(pg: Page, url: str, pages: int = 1) -> list[dict]:
     seen = {}
     for p in range(pages):
         txt = await _text(pg)
+        links = dict(await pg.evaluate("""() => [...document.querySelectorAll('a[aria-label^="View prices for "]')]
+            .map(a => [a.getAttribute('aria-label').slice(16), a.href])"""))
         for r in _parse(txt):
+            r["link"] = links.get(r["name"])
             seen.setdefault(r["name"], r)
         if p == pages - 1:
             break

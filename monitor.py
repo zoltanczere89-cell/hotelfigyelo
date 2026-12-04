@@ -162,7 +162,7 @@ async def run_city(pg, city, days_limit=None):
                     continue
                 alerted[key] = r["price"]
                 hits.append({"city": city, "hotel": r["name"], "checkin": d.isoformat(), "checkout": co.isoformat(),
-                             "nights": n, "price": r["price"], "url": url,
+                             "nights": n, "price": r["price"], "url": r.get("link") or url,
                              "discount": round(100 * (1 - r["price"] / b)) if b else None})
         await pg.wait_for_timeout(random.randint(1500, 4000))
     save(city, "alerted.json", {k: v for k, v in alerted.items() if k.split("|")[2] >= today.isoformat()})
