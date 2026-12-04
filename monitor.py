@@ -212,7 +212,7 @@ async def run_city(pg, city, days_limit=None):
                             fl["price"], fl["org"], fl["airline"] = min(offers)
                 alerted[key] = r["price"]
                 hits.append({"city": city, "hotel": r["name"], "checkin": d.isoformat(), "checkout": co.isoformat(),
-                             "nights": n, "price": r["price"], "url": r.get("link") or url,
+                             "nights": n, "price": r["price"], "url": gh.with_ts(r.get("link"), url),
                              "discount": round(100 * (1 - r["price"] / b)) if b else None, "median": b, "stars": r.get("stars"), "flight": fl})
         await pg.wait_for_timeout(random.randint(1500, 4000))
     save(city, "alerted.json", {k: v for k, v in alerted.items() if k.split("|")[2] >= today.isoformat()})

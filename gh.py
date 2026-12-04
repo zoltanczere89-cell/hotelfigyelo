@@ -46,6 +46,17 @@ def patch_url(url: str, ci: date, co: date) -> str:
     return urllib.parse.urlunparse(p._replace(query=urllib.parse.urlencode(q)))
 
 
+def with_ts(link: str, url: str) -> str:
+    """A hotel linkre ráteszi a keresés ts-ét (létszám, gyerekkor, dátum)."""
+    if not link:
+        return url
+    lp, up = urllib.parse.urlparse(link), urllib.parse.urlparse(url)
+    lq = dict(urllib.parse.parse_qsl(lp.query))
+    lq["ts"] = dict(urllib.parse.parse_qsl(up.query))["ts"]
+    lq.pop("ved", None)
+    return urllib.parse.urlunparse(lp._replace(query=urllib.parse.urlencode(lq)))
+
+
 async def _load(pg: Page, url: str, tries=4):
     for i in range(tries):
         await pg.goto(url, wait_until="networkidle")
