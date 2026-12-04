@@ -52,7 +52,17 @@ def link(org, dst, ci, co, adults=2, children=2):
     return "https://www.google.com/travel/flights?hl=en&gl=hu&curr=HUF&q=" + urllib.parse.quote(q)
 
 
-_CACHE = {}
+_CACHE = {}  # kulcs "org|dst|ci|co" -> {"v": [ár, légitársaság] | None, "d": lekérdezés napja}
+CACHE_DAYS = 3
+BUDGET = {"left": int(os.environ.get("SERP_BUDGET", "3"))}  # SerpApi hívás / város / futás
+
+
+def load_cache(data):
+    import datetime as _dt
+    today = _dt.date.today()
+    _CACHE.clear()
+    _CACHE.update({k: v for k, v in data.items()
+                   if (today - _dt.date.fromisoformat(v["d"])).days < CACHE_DAYS})
 
 
 def price(org, dst, ci, co, adults=2, children=2):
@@ -60,8 +70,14 @@ def price(org, dst, ci, co, adults=2, children=2):
     key = os.environ.get("SERPAPI_KEY")
     if not key:
         return None
-    k = (org, dst, str(ci), str(co))
-    if k not in _CACHE:
+    k = f"{org}|{dst}|{ci}|{co}"
+    if k in _CACHE:
+        v = _CACHE[k]["v"]
+        return tuple(v) if v else None
+    if BUDGET["left"] <= 0:
+        raise RuntimeError("nincs több SerpApi keret erre a futásra")
+    BUDGET["left"] -= 1
+    if True:
         q = {"engine": "google_flights", "departure_id": org, "arrival_id": dst, "outbound_date": str(ci),
              "return_date": str(co), "type": 1, "adults": adults, "children": children, "stops": 1,
              "currency": "HUF", "hl": "en", "gl": "hu", "api_key": key}
@@ -70,5 +86,6 @@ def price(org, dst, ci, co, adults=2, children=2):
         for f in r.get("best_flights", []) + r.get("other_flights", []):
             if f.get("price") and len(f.get("flights", [])) == 1 and (not best or f["price"] < best[0]):
                 best = (f["price"], f["flights"][0].get("airline", ""))
-        _CACHE[k] = best
-    return _CACHE[k]
+        import datetime as _dt
+        _CACHE[k] = {"v": list(best) if best else None, "d": _dt.date.today().isoformat()}
+    return best

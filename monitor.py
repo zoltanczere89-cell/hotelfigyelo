@@ -153,6 +153,15 @@ async def run_city(pg, city, days_limit=None):
     alerted = load(city, "alerted.json", {})
     geo = load(city, "geo.json", {})
     fly = city in CFG.get("fly_cities", [])
+    flight.load_cache(load(city, "flights.json", {}))
+    if fly:
+        # SerpApi havi keret (config: serp_monthly) szétosztva a repülős városok között, forgatva a napok között.
+        fc = CFG["fly_cities"]
+        per_day = CFG.get("serp_monthly", 250) * 0.8 / 30
+        per_city = per_day / len(fc)
+        i = fc.index(city)
+        doy = date.today().timetuple().tm_yday
+        flight.BUDGET["left"] = int(per_city) + (1 if (doy + i) % len(fc) < round((per_city % 1) * len(fc)) else 0)
     hits = []
     fresh = [(k, v) for k, v in cands.items()
              if any(f"{city}|{h}|{k[0]}|{k[1]}" not in alerted for h in v[1])]
@@ -187,18 +196,20 @@ async def run_city(pg, city, days_limit=None):
                     fl = {"airport": code, "km": km, "from": ap["from"],
                           "links": {o: flight.link(o, code, d, co) for o in ap["from"]}}
                     if os.environ.get("SERPAPI_KEY"):
-                        offers = []
+                        offers, unknown = [], False
                         for o in ap["from"]:
                             try:
                                 p = flight.price(o, code, d, co)
                             except Exception as e:
                                 print("repülő ár hiba", o, code, e, file=sys.stderr)
-                                p = None
+                                p, unknown = None, True
                             if p:
                                 offers.append((p[0], o, p[1]))
-                        if not offers:
-                            continue  # nincs közvetlen járat ezekre a napokra
-                        fl["price"], fl["org"], fl["airline"] = min(offers)
+                        save(city, "flights.json", flight._CACHE)
+                        if not offers and not unknown:
+                            continue  # biztosan nincs közvetlen járat ezekre a napokra
+                        if offers:
+                            fl["price"], fl["org"], fl["airline"] = min(offers)
                 alerted[key] = r["price"]
                 hits.append({"city": city, "hotel": r["name"], "checkin": d.isoformat(), "checkout": co.isoformat(),
                              "nights": n, "price": r["price"], "url": r.get("link") or url,

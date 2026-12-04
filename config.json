@@ -42,6 +42,7 @@
   "window_end_days": 210,
   "precheck_margin": 1.1,
   "verify_limit": 25,
+  "serp_monthly": 250,
   "pages": 3,
   "fly_cities": [
     "Greece",
