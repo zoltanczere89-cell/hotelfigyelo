@@ -1,0 +1,1250 @@
+{
+"ACE": {
+"name": "César Manrique-Lanzarote Airport",
+"lat": 28.945499,
+"lon": -13.6052,
+"from": [
+"BUD"
+]
+},
+"ADB": {
+"name": "Adnan Menderes International Airport",
+"lat": 38.2924,
+"lon": 27.157,
+"from": [
+"BUD"
+]
+},
+"AGP": {
+"name": "Málaga-Costa del Sol Airport",
+"lat": 36.678234,
+"lon": -4.500208,
+"from": [
+"BUD"
+]
+},
+"AHO": {
+"name": "Alghero-Fertilia Airport",
+"lat": 40.632099,
+"lon": 8.29077,
+"from": [
+"BUD"
+]
+},
+"ALC": {
+"name": "Alicante-Elche Miguel Hernández Airport",
+"lat": 38.2822,
+"lon": -0.558156,
+"from": [
+"BUD"
+]
+},
+"ALG": {
+"name": "Houari Boumediene Airport",
+"lat": 36.693886,
+"lon": 3.214531,
+"from": [
+"BUD"
+]
+},
+"AMM": {
+"name": "Queen Alia International Airport",
+"lat": 31.7226009369,
+"lon": 35.9931983948,
+"from": [
+"BUD",
+"BUD"
+]
+},
+"AMS": {
+"name": "Amsterdam Airport Schiphol",
+"lat": 52.308601,
+"lon": 4.76389,
+"from": [
+"BUD"
+]
+},
+"ATH": {
+"name": "Athens Eleftherios Venizelos International Airport",
+"lat": 37.936401,
+"lon": 23.9445,
+"from": [
+"BUD"
+]
+},
+"AUH": {
+"name": "Zayed International Airport",
+"lat": 24.440966,
+"lon": 54.649237,
+"from": [
+"BUD"
+]
+},
+"AYT": {
+"name": "Antalya International Airport",
+"lat": 36.898701,
+"lon": 30.800501,
+"from": [
+"BUD",
+"DEB"
+]
+},
+"BCN": {
+"name": "Josep Tarradellas Barcelona-El Prat Airport",
+"lat": 41.2971,
+"lon": 2.07846,
+"from": [
+"BUD",
+"DEB"
+]
+},
+"BEG": {
+"name": "Belgrade Nikola Tesla Airport",
+"lat": 44.818401,
+"lon": 20.309099,
+"from": [
+"BUD"
+]
+},
+"BER": {
+"name": "Berlin Brandenburg Airport",
+"lat": 52.361738,
+"lon": 13.502341,
+"from": [
+"BUD"
+]
+},
+"BFS": {
+"name": "Belfast International Airport",
+"lat": 54.6575012207,
+"lon": -6.2158298492399995,
+"from": [
+"BUD"
+]
+},
+"BGO": {
+"name": "Bergen Airport, Flesland",
+"lat": 60.2934,
+"lon": 5.21814,
+"from": [
+"BUD"
+]
+},
+"BGY": {
+"name": "Il Caravaggio International Airport",
+"lat": 45.669362,
+"lon": 9.708851,
+"from": [
+"BUD"
+]
+},
+"BHX": {
+"name": "Birmingham Airport",
+"lat": 52.453899,
+"lon": -1.74803,
+"from": [
+"BUD"
+]
+},
+"BIO": {
+"name": "Bilbao Airport",
+"lat": 43.301102,
+"lon": -2.91061,
+"from": [
+"BUD"
+]
+},
+"BJV": {
+"name": "Milas Bodrum International Airport",
+"lat": 37.249314,
+"lon": 27.66401,
+"from": [
+"BUD"
+]
+},
+"BLL": {
+"name": "Billund Airport",
+"lat": 55.740335,
+"lon": 9.157019,
+"from": [
+"BUD"
+]
+},
+"BLQ": {
+"name": "Bologna Guglielmo Marconi Airport",
+"lat": 44.5354,
+"lon": 11.2887,
+"from": [
+"BUD"
+]
+},
+"BOD": {
+"name": "Bordeaux–Mérignac Airport",
+"lat": 44.82865,
+"lon": -0.715356,
+"from": [
+"BUD"
+]
+},
+"BOJ": {
+"name": "Burgas Airport",
+"lat": 42.569917,
+"lon": 27.515173,
+"from": [
+"BUD"
+]
+},
+"BRI": {
+"name": "Bari Karol Wojtyła International Airport",
+"lat": 41.138901,
+"lon": 16.760599,
+"from": [
+"BUD"
+]
+},
+"BRS": {
+"name": "Bristol Airport",
+"lat": 51.382326,
+"lon": -2.716453,
+"from": [
+"BUD"
+]
+},
+"BRU": {
+"name": "Brussels Airport",
+"lat": 50.901402,
+"lon": 4.48444,
+"from": [
+"BUD"
+]
+},
+"BSL": {
+"name": "EuroAirport Basel–Mulhouse–Freiburg",
+"lat": 47.60068,
+"lon": 7.521117,
+"from": [
+"BUD"
+]
+},
+"BVA": {
+"name": "Beauvais-Tillé airport",
+"lat": 49.454399,
+"lon": 2.11278,
+"from": [
+"BUD"
+]
+},
+"CAG": {
+"name": "Cagliari Elmas Airport",
+"lat": 39.251499,
+"lon": 9.05428,
+"from": [
+"BUD"
+]
+},
+"CAI": {
+"name": "Cairo International Airport",
+"lat": 30.111534,
+"lon": 31.396694,
+"from": [
+"BUD"
+]
+},
+"CAN": {
+"name": "Guangzhou Baiyun International Airport",
+"lat": 23.392401,
+"lon": 113.299004,
+"from": [
+"BUD"
+]
+},
+"CDT": {
+"name": "Castellón-Costa Azahar Airport",
+"lat": 40.213889,
+"lon": 0.073333,
+"from": [
+"BUD"
+]
+},
+"CFU": {
+"name": "Corfu Ioannis Kapodistrias International Airport",
+"lat": 39.60145,
+"lon": 19.912179,
+"from": [
+"BUD"
+]
+},
+"CGN": {
+"name": "Cologne Bonn Airport",
+"lat": 50.865898,
+"lon": 7.14274,
+"from": [
+"BUD"
+]
+},
+"CHQ": {
+"name": "Chania International Airport",
+"lat": 35.531207,
+"lon": 24.150673,
+"from": [
+"BUD",
+"DEB"
+]
+},
+"CIT": {
+"name": "Shymkent International Airport",
+"lat": 42.365021,
+"lon": 69.47564,
+"from": [
+"BUD"
+]
+},
+"CKG": {
+"name": "Chongqing Jiangbei International Airport",
+"lat": 29.712254,
+"lon": 106.651895,
+"from": [
+"BUD"
+]
+},
+"CPH": {
+"name": "Copenhagen Kastrup Airport",
+"lat": 55.617900848389,
+"lon": 12.656000137329,
+"from": [
+"BUD"
+]
+},
+"CRL": {
+"name": "Brussels South Charleroi Airport",
+"lat": 50.461963,
+"lon": 4.459562,
+"from": [
+"BUD"
+]
+},
+"CTA": {
+"name": "Catania-Fontanarossa Airport",
+"lat": 37.466801,
+"lon": 15.0664,
+"from": [
+"BUD"
+]
+},
+"DBV": {
+"name": "Dubrovnik Ruđer Bošković Airport",
+"lat": 42.562247,
+"lon": 18.265543,
+"from": [
+"BUD"
+]
+},
+"DLM": {
+"name": "Dalaman International Airport",
+"lat": 36.7131,
+"lon": 28.7925,
+"from": [
+"BUD"
+]
+},
+"DTM": {
+"name": "Dortmund Airport",
+"lat": 51.518299,
+"lon": 7.61224,
+"from": [
+"BUD"
+]
+},
+"DUB": {
+"name": "Dublin Airport",
+"lat": 53.428713,
+"lon": -6.262121,
+"from": [
+"BUD"
+]
+},
+"DUS": {
+"name": "Düsseldorf Airport",
+"lat": 51.289501,
+"lon": 6.76678,
+"from": [
+"BUD"
+]
+},
+"DXB": {
+"name": "Dubai International Airport",
+"lat": 25.24979,
+"lon": 55.370992,
+"from": [
+"BUD"
+]
+},
+"EDI": {
+"name": "Edinburgh Airport",
+"lat": 55.950145,
+"lon": -3.372288,
+"from": [
+"BUD"
+]
+},
+"EIN": {
+"name": "Eindhoven Airport",
+"lat": 51.4500999451,
+"lon": 5.37452983856,
+"from": [
+"BUD",
+"DEB"
+]
+},
+"EMA": {
+"name": "East Midlands Airport",
+"lat": 52.8311,
+"lon": -1.32806,
+"from": [
+"BUD"
+]
+},
+"ESB": {
+"name": "Esenboğa International Airport",
+"lat": 40.128101,
+"lon": 32.995098,
+"from": [
+"BUD"
+]
+},
+"EVN": {
+"name": "Zvartnots International Airport",
+"lat": 40.148941,
+"lon": 44.397887,
+"from": [
+"BUD"
+]
+},
+"FAO": {
+"name": "Faro - Gago Coutinho International Airport",
+"lat": 37.015909,
+"lon": -7.970939,
+"from": [
+"BUD"
+]
+},
+"FCO": {
+"name": "Rome–Fiumicino Leonardo da Vinci International Airport",
+"lat": 41.804532,
+"lon": 12.251998,
+"from": [
+"BUD"
+]
+},
+"FMM": {
+"name": "Memmingen Allgau Airport",
+"lat": 47.988092,
+"lon": 10.238248,
+"from": [
+"BUD"
+]
+},
+"FNC": {
+"name": "Cristiano Ronaldo International Airport",
+"lat": 32.697812,
+"lon": -16.774613,
+"from": [
+"BUD"
+]
+},
+"FRA": {
+"name": "Frankfurt Main Airport",
+"lat": 50.026706,
+"lon": 8.55835,
+"from": [
+"BUD"
+]
+},
+"FUE": {
+"name": "Fuerteventura Airport",
+"lat": 28.4527,
+"lon": -13.8638,
+"from": [
+"BUD"
+]
+},
+"GDN": {
+"name": "Gdańsk Lech Wałęsa Airport",
+"lat": 54.377602,
+"lon": 18.4662,
+"from": [
+"BUD"
+]
+},
+"GHV": {
+"name": "Brașov-Ghimbav International Airport",
+"lat": 45.70558,
+"lon": 25.522871,
+"from": [
+"BUD"
+]
+},
+"GOA": {
+"name": "Genoa Cristoforo Colombo Airport",
+"lat": 44.412039,
+"lon": 8.840732,
+"from": [
+"BUD"
+]
+},
+"GOT": {
+"name": "Göteborg Landvetter Airport",
+"lat": 57.6628,
+"lon": 12.2798,
+"from": [
+"BUD"
+]
+},
+"GVA": {
+"name": "Geneva International Airport",
+"lat": 46.238098,
+"lon": 6.10895,
+"from": [
+"BUD"
+]
+},
+"GYD": {
+"name": "Heydar Aliyev International Airport",
+"lat": 40.47278,
+"lon": 50.050931,
+"from": [
+"BUD"
+]
+},
+"HAM": {
+"name": "Hamburg Helmut Schmidt Airport",
+"lat": 53.630402,
+"lon": 9.98823,
+"from": [
+"BUD"
+]
+},
+"HEL": {
+"name": "Helsinki Vantaa Airport",
+"lat": 60.318363,
+"lon": 24.963341,
+"from": [
+"BUD"
+]
+},
+"HER": {
+"name": "Heraklion International Nikos Kazantzakis Airport",
+"lat": 35.339699,
+"lon": 25.1803,
+"from": [
+"DEB"
+]
+},
+"HRG": {
+"name": "Hurghada International Airport",
+"lat": 27.176776,
+"lon": 33.796692,
+"from": [
+"BUD"
+]
+},
+"ICN": {
+"name": "Incheon International Airport",
+"lat": 37.469101,
+"lon": 126.450996,
+"from": [
+"BUD"
+]
+},
+"IST": {
+"name": "İstanbul Airport",
+"lat": 41.274874,
+"lon": 28.732136,
+"from": [
+"BUD",
+"DEB"
+]
+},
+"JED": {
+"name": "King Abdulaziz International Airport",
+"lat": 21.680241,
+"lon": 39.157436,
+"from": [
+"BUD"
+]
+},
+"JMK": {
+"name": "Mykonos Island National Airport",
+"lat": 37.435101,
+"lon": 25.348101,
+"from": [
+"BUD"
+]
+},
+"JSI": {
+"name": "Skiathos Island National Airport",
+"lat": 39.177101,
+"lon": 23.5037,
+"from": [
+"BUD"
+]
+},
+"KEF": {
+"name": "Keflavik International Airport",
+"lat": 63.985001,
+"lon": -22.6056,
+"from": [
+"BUD"
+]
+},
+"KLX": {
+"name": "Kalamata Airport",
+"lat": 37.06829833984375,
+"lon": 22.02549934387207,
+"from": [
+"BUD"
+]
+},
+"KTW": {
+"name": "Katowice Wojciech Korfanty International Airport",
+"lat": 50.476015,
+"lon": 19.080705,
+"from": [
+"BUD"
+]
+},
+"KUT": {
+"name": "David the Builder Kutaisi International Airport",
+"lat": 42.177448,
+"lon": 42.485353,
+"from": [
+"BUD"
+]
+},
+"KWI": {
+"name": "Kuwait International Airport",
+"lat": 29.224487,
+"lon": 47.969813,
+"from": [
+"BUD"
+]
+},
+"LBA": {
+"name": "Leeds Bradford Airport",
+"lat": 53.865898,
+"lon": -1.66057,
+"from": [
+"BUD"
+]
+},
+"LCA": {
+"name": "Larnaca International Airport",
+"lat": 34.875099,
+"lon": 33.624901,
+"from": [
+"BUD",
+"DEB"
+]
+},
+"LEI": {
+"name": "Almería Airport",
+"lat": 36.843899,
+"lon": -2.3701,
+"from": [
+"BUD"
+]
+},
+"LGW": {
+"name": "London Gatwick Airport",
+"lat": 51.148744,
+"lon": -0.185739,
+"from": [
+"BUD"
+]
+},
+"LHR": {
+"name": "London Heathrow Airport",
+"lat": 51.470748,
+"lon": -0.459909,
+"from": [
+"BUD"
+]
+},
+"LIS": {
+"name": "Lisbon Humberto Delgado Airport",
+"lat": 38.7813,
+"lon": -9.13592,
+"from": [
+"BUD"
+]
+},
+"LPA": {
+"name": "Gran Canaria Airport",
+"lat": 27.9319,
+"lon": -15.3866,
+"from": [
+"BUD",
+"BUD"
+]
+},
+"LPL": {
+"name": "Liverpool John Lennon Airport",
+"lat": 53.334863,
+"lon": -2.849637,
+"from": [
+"BUD"
+]
+},
+"LTN": {
+"name": "London Luton Airport",
+"lat": 51.874699,
+"lon": -0.368333,
+"from": [
+"BUD",
+"DEB"
+]
+},
+"LUX": {
+"name": "Luxembourg-Findel International Airport",
+"lat": 49.626845,
+"lon": 6.212134,
+"from": [
+"BUD"
+]
+},
+"LYS": {
+"name": "Lyon Saint-Exupéry Airport",
+"lat": 45.725996,
+"lon": 5.090139,
+"from": [
+"BUD"
+]
+},
+"MAD": {
+"name": "Adolfo Suárez Madrid–Barajas Airport",
+"lat": 40.493407,
+"lon": -3.572249,
+"from": [
+"BUD"
+]
+},
+"MAN": {
+"name": "Manchester Airport",
+"lat": 53.349375,
+"lon": -2.279521,
+"from": [
+"BUD"
+]
+},
+"MIR": {
+"name": "Monastir Habib Bourguiba International Airport",
+"lat": 35.75809860229492,
+"lon": 10.75469970703125,
+"from": [
+"DEB"
+]
+},
+"MLA": {
+"name": "Malta International Airport",
+"lat": 35.845932,
+"lon": 14.491546,
+"from": [
+"BUD"
+]
+},
+"MRS": {
+"name": "Marseille Provence Airport",
+"lat": 43.438088,
+"lon": 5.2125,
+"from": [
+"BUD"
+]
+},
+"MUC": {
+"name": "Munich Airport",
+"lat": 48.353802,
+"lon": 11.7861,
+"from": [
+"BUD",
+"DEB"
+]
+},
+"NAP": {
+"name": "Naples International Airport",
+"lat": 40.886002,
+"lon": 14.2908,
+"from": [
+"BUD"
+]
+},
+"NCE": {
+"name": "Nice-Côte d'Azur Airport",
+"lat": 43.658401,
+"lon": 7.21587,
+"from": [
+"BUD"
+]
+},
+"NCL": {
+"name": "Newcastle International Airport",
+"lat": 55.037958,
+"lon": -1.689577,
+"from": [
+"BUD"
+]
+},
+"NGB": {
+"name": "Ningbo Lishe International Airport",
+"lat": 29.82670021057129,
+"lon": 121.46199798583984,
+"from": [
+"BUD"
+]
+},
+"NTE": {
+"name": "Nantes Atlantique Airport",
+"lat": 47.153198,
+"lon": -1.61073,
+"from": [
+"BUD"
+]
+},
+"OPO": {
+"name": "Francisco de Sá Carneiro Airport",
+"lat": 41.2481002808,
+"lon": -8.68138980865,
+"from": [
+"BUD"
+]
+},
+"OSL": {
+"name": "Oslo-Gardermoen International Airport",
+"lat": 60.193901,
+"lon": 11.1004,
+"from": [
+"BUD"
+]
+},
+"OTP": {
+"name": "Bucharest Henri Coandă International Airport",
+"lat": 44.571792,
+"lon": 26.103285,
+"from": [
+"BUD"
+]
+},
+"PEK": {
+"name": "Beijing Capital International Airport",
+"lat": 40.077349,
+"lon": 116.596702,
+"from": [
+"BUD"
+]
+},
+"PFO": {
+"name": "Paphos International Airport",
+"lat": 34.717999,
+"lon": 32.485699,
+"from": [
+"BUD"
+]
+},
+"PHL": {
+"name": "Philadelphia International Airport",
+"lat": 39.871899,
+"lon": -75.241096,
+"from": [
+"BUD"
+]
+},
+"PMI": {
+"name": "Palma de Mallorca Airport",
+"lat": 39.551701,
+"lon": 2.73881,
+"from": [
+"BUD"
+]
+},
+"PMO": {
+"name": "Falcone–Borsellino Airport",
+"lat": 38.175999,
+"lon": 13.091,
+"from": [
+"BUD"
+]
+},
+"PRG": {
+"name": "Václav Havel Airport Prague",
+"lat": 50.100874,
+"lon": 14.259911,
+"from": [
+"BUD"
+]
+},
+"PSA": {
+"name": "Pisa International Airport",
+"lat": 43.683899,
+"lon": 10.3927,
+"from": [
+"BUD"
+]
+},
+"PVG": {
+"name": "Shanghai Pudong International Airport",
+"lat": 31.1434,
+"lon": 121.805,
+"from": [
+"BUD"
+]
+},
+"PVK": {
+"name": "Aktion National Airport",
+"lat": 38.925499,
+"lon": 20.765301,
+"from": [
+"BUD"
+]
+},
+"QSR": {
+"name": "Salerno Costa d'Amalfi Airport",
+"lat": 40.620399,
+"lon": 14.9113,
+"from": [
+"BUD"
+]
+},
+"RAK": {
+"name": "Marrakesh Menara Airport",
+"lat": 31.604807,
+"lon": -8.035788,
+"from": [
+"BUD"
+]
+},
+"RHO": {
+"name": "Rhodes International Airport \"Diagoras\"",
+"lat": 36.405399,
+"lon": 28.086201,
+"from": [
+"BUD"
+]
+},
+"RIX": {
+"name": "Riga International Airport",
+"lat": 56.920752,
+"lon": 23.970711,
+"from": [
+"BUD"
+]
+},
+"RMI": {
+"name": "Federico Fellini International Airport",
+"lat": 44.020024,
+"lon": 12.612198,
+"from": [
+"BUD"
+]
+},
+"RMO": {
+"name": "Chişinău International Airport",
+"lat": 46.92774,
+"lon": 28.931704,
+"from": [
+"BUD"
+]
+},
+"SAW": {
+"name": "Istanbul Sabiha Gökçen International Airport",
+"lat": 40.898602,
+"lon": 29.3092,
+"from": [
+"BUD"
+]
+},
+"SEN": {
+"name": "London Southend Airport",
+"lat": 51.570562,
+"lon": 0.693627,
+"from": [
+"BUD"
+]
+},
+"SID": {
+"name": "Amílcar Cabral International Airport",
+"lat": 16.7414,
+"lon": -22.9494,
+"from": [
+"BUD"
+]
+},
+"SKG": {
+"name": "Thessaloniki Macedonia International Airport",
+"lat": 40.51928,
+"lon": 22.970009,
+"from": [
+"BUD"
+]
+},
+"SKP": {
+"name": "Skopje International Airport",
+"lat": 41.958087,
+"lon": 21.622581,
+"from": [
+"BUD"
+]
+},
+"SNN": {
+"name": "Shannon Airport",
+"lat": 52.702,
+"lon": -8.92482,
+"from": [
+"BUD"
+]
+},
+"SOF": {
+"name": "Sofia Airport",
+"lat": 42.696357,
+"lon": 23.417671,
+"from": [
+"BUD"
+]
+},
+"SPX": {
+"name": "Sphinx International Airport",
+"lat": 30.108179,
+"lon": 30.895728,
+"from": [
+"BUD"
+]
+},
+"SSH": {
+"name": "Sharm El Sheikh International Airport",
+"lat": 27.977272,
+"lon": 34.394717,
+"from": [
+"BUD"
+]
+},
+"STN": {
+"name": "London Stansted Airport",
+"lat": 51.884998,
+"lon": 0.235,
+"from": [
+"BUD"
+]
+},
+"STR": {
+"name": "Stuttgart Airport",
+"lat": 48.689899,
+"lon": 9.22196,
+"from": [
+"BUD"
+]
+},
+"SUF": {
+"name": "Lamezia Terme Sant'Eufemia International Airport",
+"lat": 38.906214,
+"lon": 16.246007,
+"from": [
+"BUD"
+]
+},
+"SZX": {
+"name": "Shenzhen Bao'an International Airport",
+"lat": 22.639474,
+"lon": 113.803262,
+"from": [
+"BUD"
+]
+},
+"TAS": {
+"name": "Tashkent International Airport",
+"lat": 41.2579,
+"lon": 69.281197,
+"from": [
+"BUD"
+]
+},
+"TCP": {
+"name": "Taba International Airport",
+"lat": 29.594496,
+"lon": 34.775752,
+"from": [
+"BUD"
+]
+},
+"TFS": {
+"name": "Tenerife Sur Airport",
+"lat": 28.0445,
+"lon": -16.5725,
+"from": [
+"BUD"
+]
+},
+"TGD": {
+"name": "Podgorica Airport / Podgorica Golubovci Airbase",
+"lat": 42.359402,
+"lon": 19.2519,
+"from": [
+"BUD"
+]
+},
+"TGM": {
+"name": "Târgu Mureş Transilvania International Airport",
+"lat": 46.467701,
+"lon": 24.4125,
+"from": [
+"BUD"
+]
+},
+"TIA": {
+"name": "Tirana International Airport Mother Teresa",
+"lat": 41.4147,
+"lon": 19.7206,
+"from": [
+"BUD",
+"DEB"
+]
+},
+"TLL": {
+"name": "Lennart Meri Tallinn Airport",
+"lat": 59.413246,
+"lon": 24.83264,
+"from": [
+"BUD"
+]
+},
+"TLS": {
+"name": "Toulouse-Blagnac Airport",
+"lat": 43.629101,
+"lon": 1.36382,
+"from": [
+"BUD"
+]
+},
+"TLV": {
+"name": "Ben Gurion International Airport",
+"lat": 32.011398,
+"lon": 34.8867,
+"from": [
+"BUD",
+"BUD",
+"BUD",
+"DEB",
+"DEB"
+]
+},
+"TRN": {
+"name": "Turin Airport",
+"lat": 45.200802,
+"lon": 7.64963,
+"from": [
+"BUD"
+]
+},
+"TSF": {
+"name": "Treviso Airport",
+"lat": 45.648399,
+"lon": 12.1944,
+"from": [
+"BUD"
+]
+},
+"VAR": {
+"name": "Varna Airport",
+"lat": 43.232101,
+"lon": 27.8251,
+"from": [
+"DEB"
+]
+},
+"VCE": {
+"name": "Venice Marco Polo Airport",
+"lat": 45.505299,
+"lon": 12.3519,
+"from": [
+"BUD",
+"BUD"
+]
+},
+"VIE": {
+"name": "Vienna International Airport",
+"lat": 48.110298,
+"lon": 16.5697,
+"from": [
+"BUD"
+]
+},
+"VLC": {
+"name": "Valencia Airport",
+"lat": 39.489162,
+"lon": -0.480961,
+"from": [
+"BUD"
+]
+},
+"VNO": {
+"name": "Vilnius International Airport",
+"lat": 54.634102,
+"lon": 25.285801,
+"from": [
+"BUD"
+]
+},
+"WMI": {
+"name": "Warsaw Modlin Airport",
+"lat": 52.451099,
+"lon": 20.6518,
+"from": [
+"BUD"
+]
+},
+"WRO": {
+"name": "Copernicus Wrocław Airport",
+"lat": 51.103719,
+"lon": 16.882096,
+"from": [
+"BUD"
+]
+},
+"XIY": {
+"name": "Xi'an Xianyang International Airport",
+"lat": 34.442207,
+"lon": 108.762385,
+"from": [
+"BUD"
+]
+},
+"YYZ": {
+"name": "Toronto Pearson International Airport",
+"lat": 43.675935,
+"lon": -79.629421,
+"from": [
+"BUD"
+]
+},
+"ZAD": {
+"name": "Zadar Airport",
+"lat": 44.096986,
+"lon": 15.353565,
+"from": [
+"BUD"
+]
+},
+"ZRH": {
+"name": "Zürich Airport",
+"lat": 47.458056,
+"lon": 8.548056,
+"from": [
+"BUD"
+]
+},
+"ZTH": {
+"name": "Zakynthos International Airport \"Dionysios Solomos\"",
+"lat": 37.7509,
+"lon": 20.8843,
+"from": [
+"BUD"
+]
+}
+}

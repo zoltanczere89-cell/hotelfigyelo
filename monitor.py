@@ -4,7 +4,7 @@ from datetime import date, timedelta
 from email.message import EmailMessage
 from pathlib import Path
 from playwright.async_api import async_playwright
-import gh
+import flight, gh
 
 ROOT = Path(__file__).parent
 CFG = json.loads((ROOT / "config.json").read_text())
@@ -49,6 +49,7 @@ def send(title, body, click=None):
 def notify(items):
     lines = [f"{i['hotel']} ({i['city']}): {i['checkin']} → {i['checkout']}, {i['nights']} éj, "
              f"{i['price']:,} Ft/éj".replace(",", " ") + (f" (-{i['discount']}%)" if i.get("discount") else "")
+             + (f", repülő: {'/'.join(i['flight']['from'])} → {i['flight']['airport']} ({i['flight']['km']} km)" if i.get("flight") else "")
              for i in items]
     title = f"Hotel akcio: {len(items)} talalat"
     body = "\n".join(lines)
@@ -62,7 +63,9 @@ def notify(items):
     if user and pw:
         msg = EmailMessage()
         msg["Subject"], msg["From"], msg["To"] = title, user, os.environ.get("MAIL_TO") or user
-        msg.set_content("\n\n".join(f"{l}\n{i['url']}" for l, i in zip(lines, items)))
+        msg.set_content("\n\n".join(f"{l}\nHotel: {i['url']}" + "".join(
+            f"\nRepülő {o}: {u}" for o, u in (i.get("flight") or {}).get("links", {}).items())
+            for l, i in zip(lines, items)))
         with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context()) as s:
             s.login(user, pw)
             s.send_message(msg)
@@ -139,6 +142,8 @@ async def run_city(pg, city, days_limit=None):
 
     # 3) ellenőrzés a valódi több éjszakás lekérdezéssel
     alerted = load(city, "alerted.json", {})
+    geo = load(city, "geo.json", {})
+    fly = city in CFG.get("fly_cities", [])
     hits = []
     fresh = [(k, v) for k, v in cands.items()
              if any(f"{city}|{h}|{k[0]}|{k[1]}" not in alerted for h in v[1])]
@@ -160,10 +165,22 @@ async def run_city(pg, city, days_limit=None):
                 key = f"{city}|{r['name']}|{d}|{n}"
                 if key in alerted and alerted[key] <= r["price"]:
                     continue
+                fl = None
+                if fly:
+                    if r["name"] not in geo:
+                        g = await flight.locate(pg, r["name"], city)
+                        geo[r["name"]] = flight.airports_near(*g)[:3] if g else None
+                        save(city, "geo.json", geo)
+                    near = geo[r["name"]]
+                    if not near:
+                        continue
+                    km, code, ap = near[0]
+                    fl = {"airport": code, "km": km, "from": ap["from"],
+                          "links": {o: flight.link(o, code, d, co) for o in ap["from"]}}
                 alerted[key] = r["price"]
                 hits.append({"city": city, "hotel": r["name"], "checkin": d.isoformat(), "checkout": co.isoformat(),
                              "nights": n, "price": r["price"], "url": r.get("link") or url,
-                             "discount": round(100 * (1 - r["price"] / b)) if b else None})
+                             "discount": round(100 * (1 - r["price"] / b)) if b else None, "flight": fl})
         await pg.wait_for_timeout(random.randint(1500, 4000))
     save(city, "alerted.json", {k: v for k, v in alerted.items() if k.split("|")[2] >= today.isoformat()})
     return hits

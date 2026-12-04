@@ -42,5 +42,20 @@
   "window_end_days": 210,
   "precheck_margin": 1.1,
   "verify_limit": 25,
-  "pages": 3
+  "pages": 3,
+  "fly_cities": [
+    "Greece",
+    "Italy",
+    "Spain",
+    "Portugal",
+    "Cyprus",
+    "Montenegro",
+    "Turkey",
+    "Germany",
+    "Switzerland",
+    "France",
+    "Monaco",
+    "United Kingdom",
+    "Iceland"
+  ]
 }
