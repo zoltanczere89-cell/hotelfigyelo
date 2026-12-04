@@ -56,7 +56,7 @@ def _fl(i):
 
 
 def notify(items):
-    lines = [f"{i['hotel']} ({i['city']}): {i['checkin']} → {i['checkout']}, {i['nights']} éj, "
+    lines = [f"{i['hotel']}{' ' + '★' * i['stars'] if i.get('stars') else ''} ({i['city']}): {i['checkin']} → {i['checkout']}, {i['nights']} éj, "
              f"{i['price']:,} Ft/éj".replace(",", " ") + (f" (-{i['discount']}%)" if i.get("discount") else "")
              + (_fl(i) if i.get("flight") else "")
              for i in items]
@@ -213,7 +213,7 @@ async def run_city(pg, city, days_limit=None):
                 alerted[key] = r["price"]
                 hits.append({"city": city, "hotel": r["name"], "checkin": d.isoformat(), "checkout": co.isoformat(),
                              "nights": n, "price": r["price"], "url": r.get("link") or url,
-                             "discount": round(100 * (1 - r["price"] / b)) if b else None, "median": b, "flight": fl})
+                             "discount": round(100 * (1 - r["price"] / b)) if b else None, "median": b, "stars": r.get("stars"), "flight": fl})
         await pg.wait_for_timeout(random.randint(1500, 4000))
     save(city, "alerted.json", {k: v for k, v in alerted.items() if k.split("|")[2] >= today.isoformat()})
     return hits
@@ -267,7 +267,7 @@ def write_feed(hits, path=Path("deals.json")):
     new = []
     for h in hits:
         f = h.get("flight") or {}
-        new.append({"hotel": h["hotel"], "place": h["city"], "checkin": h["checkin"], "nights": h["nights"],
+        new.append({"hotel": h["hotel"], "stars": h.get("stars"), "place": h["city"], "checkin": h["checkin"], "nights": h["nights"],
                     "perNight": h["price"], "median": h.get("median") or h["price"], "link": h["url"],
                     "flight": f.get("price"), "airline": f.get("airline"), "airport": f.get("airport"),
                     "total": h["price"] * h["nights"] + f["price"] if f.get("price") else None,

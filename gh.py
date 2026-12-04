@@ -133,15 +133,32 @@ async def build_template(pg: Page, city: str, adults: int, child_ages: list[int]
     return pg.url
 
 
+NOT_MATCH = re.compile(r"Places that don.t exactly match", re.I)
+STAR = re.compile(r"^(\d)-star hotel$")
+
+
 def _parse(txt):
     m = re.search(r"\d[\d,.K]* results\n", txt)
-    lines = [l.strip() for l in (txt[m.end():] if m else txt).split("\n")]
+    body = txt[m.end():] if m else txt
+    cut = NOT_MATCH.search(body)  # alatta a Google nem a szűrőnek megfelelő helyeket mutat
+    if cut:
+        body = body[:cut.start()]
+    lines = [l.strip() for l in body.split("\n")]
     out = []
     for i, l in enumerate(lines):
         pm = PRICE.match(l)
-        if pm and i > 0 and lines[i - 1] and lines[i - 1] != "VACATION RENTAL" \
-                and not NOT_HOTEL.search(lines[i - 1]):
-            out.append({"name": lines[i - 1], "price": int(re.sub(r"\D", "", pm.group(1)))})
+        if not (pm and i > 0 and lines[i - 1] and lines[i - 1] != "VACATION RENTAL" and not NOT_HOTEL.search(lines[i - 1])):
+            continue
+        stars = None
+        for nxt in lines[i + 1:i + 40]:
+            if nxt == "View prices" or PRICE.match(nxt):
+                break
+            sm = STAR.match(nxt)
+            if sm:
+                stars = int(sm.group(1))
+                break
+        if stars and stars >= 4:  # csak igazi, legalább 4 csillagos hotel
+            out.append({"name": lines[i - 1], "price": int(re.sub(r"\D", "", pm.group(1))), "stars": stars})
     return out
 
 
