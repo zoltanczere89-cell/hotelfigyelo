@@ -1,5 +1,5 @@
 """Közeli reptér keresése és Google Flights link (csak közvetlen járat BUD/DEB-ről)."""
-import json, math, re, urllib.parse, urllib.request
+import json, math, os, re, urllib.parse, urllib.request
 from pathlib import Path
 
 AIRPORTS = json.loads((Path(__file__).parent / "airports.json").read_text())
@@ -50,3 +50,25 @@ def airports_near(lat, lon):
 def link(org, dst, ci, co, adults=2, children=2):
     q = f"Flights to {dst} from {org} on {ci} through {co} nonstop {adults} adults {children} children"
     return "https://www.google.com/travel/flights?hl=en&gl=hu&curr=HUF&q=" + urllib.parse.quote(q)
+
+
+_CACHE = {}
+
+
+def price(org, dst, ci, co, adults=2, children=2):
+    """Legolcsóbb közvetlen oda-vissza ár (összesen, minden utasra) SerpApi-val: (ár, légitársaság) vagy None."""
+    key = os.environ.get("SERPAPI_KEY")
+    if not key:
+        return None
+    k = (org, dst, str(ci), str(co))
+    if k not in _CACHE:
+        q = {"engine": "google_flights", "departure_id": org, "arrival_id": dst, "outbound_date": str(ci),
+             "return_date": str(co), "type": 1, "adults": adults, "children": children, "stops": 1,
+             "currency": "HUF", "hl": "en", "gl": "hu", "api_key": key}
+        r = json.load(urllib.request.urlopen("https://serpapi.com/search.json?" + urllib.parse.urlencode(q), timeout=60))
+        best = None
+        for f in r.get("best_flights", []) + r.get("other_flights", []):
+            if f.get("price") and len(f.get("flights", [])) == 1 and (not best or f["price"] < best[0]):
+                best = (f["price"], f["flights"][0].get("airline", ""))
+        _CACHE[k] = best
+    return _CACHE[k]

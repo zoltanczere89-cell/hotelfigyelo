@@ -30,7 +30,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
-      - run: python monitor.py --city "${{ matrix.city }}" --hits-out "hits/${{ matrix.city }}.json"
+      - env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: python monitor.py --city "${{ matrix.city }}" --hits-out "hits/${{ matrix.city }}.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

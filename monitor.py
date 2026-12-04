@@ -46,10 +46,19 @@ def send(title, body, click=None):
     print(title + "\n" + body)
 
 
+def _fl(i):
+    f = i["flight"]
+    if f.get("price"):
+        total = i["price"] * i["nights"] + f["price"]
+        return (f"\n  repülő: {f['org']} → {f['airport']} ({f['km']} km), {f['airline']}, {f['price']:,} Ft oda-vissza 4 főre"
+                f"\n  ÖSSZESEN: {total:,} Ft").replace(",", " ")
+    return f", repülő: {'/'.join(f['from'])} → {f['airport']} ({f['km']} km)"
+
+
 def notify(items):
     lines = [f"{i['hotel']} ({i['city']}): {i['checkin']} → {i['checkout']}, {i['nights']} éj, "
              f"{i['price']:,} Ft/éj".replace(",", " ") + (f" (-{i['discount']}%)" if i.get("discount") else "")
-             + (f", repülő: {'/'.join(i['flight']['from'])} → {i['flight']['airport']} ({i['flight']['km']} km)" if i.get("flight") else "")
+             + (_fl(i) if i.get("flight") else "")
              for i in items]
     title = f"Hotel akcio: {len(items)} talalat"
     body = "\n".join(lines)
@@ -177,6 +186,19 @@ async def run_city(pg, city, days_limit=None):
                     km, code, ap = near[0]
                     fl = {"airport": code, "km": km, "from": ap["from"],
                           "links": {o: flight.link(o, code, d, co) for o in ap["from"]}}
+                    if os.environ.get("SERPAPI_KEY"):
+                        offers = []
+                        for o in ap["from"]:
+                            try:
+                                p = flight.price(o, code, d, co)
+                            except Exception as e:
+                                print("repülő ár hiba", o, code, e, file=sys.stderr)
+                                p = None
+                            if p:
+                                offers.append((p[0], o, p[1]))
+                        if not offers:
+                            continue  # nincs közvetlen járat ezekre a napokra
+                        fl["price"], fl["org"], fl["airline"] = min(offers)
                 alerted[key] = r["price"]
                 hits.append({"city": city, "hotel": r["name"], "checkin": d.isoformat(), "checkout": co.isoformat(),
                              "nights": n, "price": r["price"], "url": r.get("link") or url,
