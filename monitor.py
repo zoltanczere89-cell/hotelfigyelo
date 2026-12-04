@@ -107,8 +107,11 @@ async def run_city(pg, city, days_limit=None):
         for r in res:
             nightly.setdefault(r["name"], {})[d.isoformat()] = r["price"]
         await pg.wait_for_timeout(random.randint(1500, 4000))
-    if not got:
+    if not got and not nightly:
         raise RuntimeError("egy dátumra sem jött ár")
+    if not got:
+        print(city, "ma nem jött ár, kihagyom")
+        return []
     cutoff = start.isoformat()
     for h in nightly.values():
         for k in [k for k in h if k < cutoff]:
