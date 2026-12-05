@@ -82,5 +82,52 @@
  "Corrada de Torales": null,
  "Boutique Hotel Luna Granada Centro": [],
  "Numa Granada Vega": [],
- "Eurostars Vila de Allariz Hotel & Balneario": []
+ "Eurostars Vila de Allariz Hotel & Balneario": [],
+ "Soho Valencia, Ruzafa": [
+  [
+   9,
+   "VLC",
+   {
+    "name": "Valencia Airport",
+    "lat": 39.489162,
+    "lon": -0.480961,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Blanq Comedias": [
+  [
+   10,
+   "VLC",
+   {
+    "name": "Valencia Airport",
+    "lat": 39.489162,
+    "lon": -0.480961,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Niu Line": [
+  [
+   37,
+   "ALC",
+   {
+    "name": "Alicante-Elche Miguel Hernández Airport",
+    "lat": 38.2822,
+    "lon": -0.558156,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Eurostars Palacio Santa Marta": [],
+ "Eurostars Azahar": [],
+ "Eurostars Guadalquivir": [],
+ "Cuevas El Atochal · Orígenes": null,
+ "Eurostars San Antón": []
 }

@@ -19,5 +19,31 @@
   ]
  ],
  "Cuturissi Hospitality & Wellness - Ragusa Ibla": [],
- "Charm Airport": []
+ "Charm Airport": [],
+ "Vesuvio Inn Bed & Wine Experience": [
+  [
+   18,
+   "NAP",
+   {
+    "name": "Naples International Airport",
+    "lat": 40.886002,
+    "lon": 14.2908,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   42,
+   "QSR",
+   {
+    "name": "Salerno Costa d'Amalfi Airport",
+    "lat": 40.620399,
+    "lon": 14.9113,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
 }

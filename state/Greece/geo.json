@@ -140,5 +140,75 @@
     ]
    }
   ]
+ ],
+ "Hestia - Alexandras 38": [
+  [
+   19,
+   "ATH",
+   {
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "lat": 37.936401,
+    "lon": 23.9445,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Kipos Suites": [
+  [
+   5,
+   "HER",
+   {
+    "name": "Heraklion International Nikos Kazantzakis Airport",
+    "lat": 35.339699,
+    "lon": 25.1803,
+    "from": [
+     "DEB"
+    ]
+   }
+  ]
+ ],
+ "Bob W Athens Akadimia": [
+  [
+   19,
+   "ATH",
+   {
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "lat": 37.936401,
+    "lon": 23.9445,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Phalerus Suites": [
+  [
+   22,
+   "ATH",
+   {
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "lat": 37.936401,
+    "lon": 23.9445,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Elliot Petralona, Athens": [
+  [
+   21,
+   "ATH",
+   {
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "lat": 37.936401,
+    "lon": 23.9445,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }

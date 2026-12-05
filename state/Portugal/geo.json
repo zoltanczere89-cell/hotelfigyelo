@@ -144,5 +144,21 @@
     ]
    }
   ]
- ]
+ ],
+ "Quinta São Miguel de Arcos": [
+  [
+   16,
+   "OPO",
+   {
+    "name": "Francisco de Sá Carneiro Airport",
+    "lat": 41.2481002808,
+    "lon": -8.68138980865,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "The Village - Praia D'el Rey Golf & Beach Resort": null,
+ "Pousada Convento Beja": []
 }

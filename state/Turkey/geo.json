@@ -154,5 +154,147 @@
     ]
    }
   ]
- ]
+ ],
+ "City Life Istanbul BayMari Suites": [
+  [
+   33,
+   "IST",
+   {
+    "name": "İstanbul Airport",
+    "lat": 41.274874,
+    "lon": 28.732136,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ],
+  [
+   41,
+   "SAW",
+   {
+    "name": "Istanbul Sabiha Gökçen International Airport",
+    "lat": 40.898602,
+    "lon": 29.3092,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "D Twins Airport Hotel": [
+  [
+   7,
+   "IST",
+   {
+    "name": "İstanbul Airport",
+    "lat": 41.274874,
+    "lon": 28.732136,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ],
+ "Ezkar Hotel": [
+  [
+   32,
+   "IST",
+   {
+    "name": "İstanbul Airport",
+    "lat": 41.274874,
+    "lon": 28.732136,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ],
+  [
+   49,
+   "SAW",
+   {
+    "name": "Istanbul Sabiha Gökçen International Airport",
+    "lat": 40.898602,
+    "lon": 29.3092,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "ALACA CAVE CAPPADOCIA": [],
+ "Muyan Suites": [
+  [
+   31,
+   "SAW",
+   {
+    "name": "Istanbul Sabiha Gökçen International Airport",
+    "lat": 40.898602,
+    "lon": 29.3092,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   36,
+   "IST",
+   {
+    "name": "İstanbul Airport",
+    "lat": 41.274874,
+    "lon": 28.732136,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ],
+ "Wolf Suites Butik Otel": [
+  [
+   5,
+   "AYT",
+   {
+    "name": "Antalya International Airport",
+    "lat": 36.898701,
+    "lon": 30.800501,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ],
+ "Plus Florya BayMari Suites İstanbul": [
+  [
+   33,
+   "IST",
+   {
+    "name": "İstanbul Airport",
+    "lat": 41.274874,
+    "lon": 28.732136,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ],
+  [
+   44,
+   "SAW",
+   {
+    "name": "Istanbul Sabiha Gökçen International Airport",
+    "lat": 40.898602,
+    "lon": 29.3092,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Concept Royal": [],
+ "Falaylar": [],
+ "Teymur Continental Hotel": null
 }

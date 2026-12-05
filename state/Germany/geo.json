@@ -28,5 +28,36 @@
   ]
  ],
  "Quartier 5": [],
- "Lakeside Resort Michaela": []
+ "Lakeside Resort Michaela": [],
+ "ApartOne Altstadt-Hotel": [],
+ "Hotel Dreiländerbrücke": [
+  [
+   6,
+   "BSL",
+   {
+    "name": "EuroAirport Basel–Mulhouse–Freiburg",
+    "lat": 47.60068,
+    "lon": 7.521117,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "INNSiDE by Meliá Leipzig": [],
+ "Intergroup Business & Design Hotel Ingolstadt": [
+  [
+   54,
+   "MUC",
+   {
+    "name": "Munich Airport",
+    "lat": 48.353802,
+    "lon": 11.7861,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ]
 }
