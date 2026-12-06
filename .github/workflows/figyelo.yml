@@ -1,7 +1,7 @@
 name: hotelfigyelo
 on:
   schedule:
-    - cron: "0 8 * * *"
+    - cron: "17 0 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -46,6 +46,7 @@ jobs:
     needs: scan
     if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -56,6 +57,11 @@ jobs:
         with:
           path: .
           merge-multiple: true
+      - name: wait until 08:05 UTC
+        if: github.event_name == 'schedule'
+        run: |
+          t=$(date -u -d "08:05" +%s); n=$(date -u +%s)
+          if [ $n -lt $t ]; then sleep $((t-n)); fi
       - run: python monitor.py --notify-from hits
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
