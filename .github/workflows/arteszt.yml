@@ -19,7 +19,8 @@ jobs:
           async def main():
               async with async_playwright() as p:
                   pg = await (await p.chromium.launch()).new_page()
-                  print("DETAIL", await gh.detail_price(pg, link))
+                  await pg.goto(link, wait_until="networkidle"); await pg.wait_for_timeout(4000)
+                  t = await pg.inner_text("body"); print("URL", pg.url[:80]); i = t.find("Vayalen Boutiquehotel Vienna\nBack"); print("TXT", repr(t[i:i+1200] if i>=0 else t[:1500]))
           asyncio.run(main())
           PY
           python t.py
