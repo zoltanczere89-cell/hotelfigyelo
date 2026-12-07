@@ -216,12 +216,12 @@ async def detail_price(pg: Page, link: str) -> int | None:
         txt = await pg.inner_text("body")
     except Exception:
         return None
-    i = txt.find("Nightly total")
+    i = txt.find("Back to list of all results")
     if i < 0:
         return None
     body = txt[i:]
-    for stop in ("Reviews\n", "Nearby", "About this hotel"):
-        j = body.find(stop, 50)
+    for stop in ("Track this hotel", "Similar hotels", "Reviews\nReviews"):
+        j = body.find(stop)
         if j > 0:
             body = body[:j]
     vals = [int(re.sub(r"\D", "", a or b)) for a, b in DETAIL_PRICE.findall(body)]
