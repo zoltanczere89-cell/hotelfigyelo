@@ -20,5 +20,6 @@ jobs:
               async with async_playwright() as p:
                   pg = await (await p.chromium.launch()).new_page()
                   print("DETAIL", await gh.detail_price(pg, link))
+          asyncio.run(main())
           PY
           python t.py
