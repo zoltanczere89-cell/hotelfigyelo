@@ -180,6 +180,11 @@ async def run_city(pg, city, days_limit=None):
             if disc < 1 and not b:
                 continue
             if r["price"] < limit and (disc == 1 or r["price"] <= b * disc):
+                # ellenőrzés a hotel saját oldalán: a lista ára néha hibás (pl. 2026-12-07)
+                dp = await gh.detail_price(pg, gh.with_ts(r.get("link"), url)) if r.get("link") else None
+                if dp is None or dp > r["price"] * 1.15:
+                    print("árellenőrzés elbukott", r["name"], d, n, r["price"], "->", dp)
+                    continue
                 key = f"{city}|{r['name']}|{d}|{n}"
                 if key in alerted and alerted[key] <= r["price"]:
                     continue

@@ -203,3 +203,27 @@ async def fetch(pg: Page, url: str, pages: int = 1) -> list[dict]:
                 break
         await pg.wait_for_timeout(800)
     return list(seen.values())
+
+
+DETAIL_PRICE = re.compile(r"HUF\s*([\d,  ]+\d)|(\d[\d  ,]*\d)\s*HUF")
+
+
+async def detail_price(pg: Page, link: str) -> int | None:
+    """A hotel saját Google oldaláról a legolcsóbb éjszakai ár (ugyanaz, amit a user lát)."""
+    try:
+        await _load(pg, link)
+        await pg.wait_for_timeout(3000)
+        txt = await pg.inner_text("body")
+    except Exception:
+        return None
+    i = txt.find("Nightly total")
+    if i < 0:
+        return None
+    body = txt[i:]
+    for stop in ("Reviews\n", "Nearby", "About this hotel"):
+        j = body.find(stop, 50)
+        if j > 0:
+            body = body[:j]
+    vals = [int(re.sub(r"\D", "", a or b)) for a, b in DETAIL_PRICE.findall(body)]
+    vals = [v for v in vals if v > 1000]
+    return min(vals) if vals else None

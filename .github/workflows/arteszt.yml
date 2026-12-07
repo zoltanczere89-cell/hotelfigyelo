@@ -12,18 +12,14 @@ jobs:
       - run: |
           cat > t.py <<'PY'
           import asyncio, json, gh
-          from datetime import date
           from playwright.async_api import async_playwright
+          L = json.load(open("deals.json"))
+          L = L if isinstance(L, list) else L.get("deals", [])
+          link = [x for x in L if "Vayalen" in x.get("hotel","")][0]["link"]
           async def main():
-              tpl = json.load(open("state/Austria/template.json"))
               async with async_playwright() as p:
-                  b = await p.chromium.launch()
-                  pg = await b.new_page()
-                  for k in [17,18,19,20,21,19]:
-                      url = gh.patch_url(tpl, date(2027,1,k), date(2027,1,k+1))
-                      res = await gh.fetch(pg, url, 1)
-                      v = [r for r in res if "Vayalen" in r["name"]]
-                      print("R", k, v, res[:2])
+                  pg = await (await p.chromium.launch()).new_page()
+                  print("DETAIL", await gh.detail_price(pg, link))
           asyncio.run(main())
           PY
           python t.py
