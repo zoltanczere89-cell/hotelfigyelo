@@ -1,0 +1,29 @@
+name: arteszt
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+      - run: |
+          cat > t.py <<'PY'
+          import asyncio, json, gh
+          from datetime import date
+          from playwright.async_api import async_playwright
+          async def main():
+              tpl = json.load(open("state/Austria/template.json"))
+              url = gh.patch_url(tpl, date(2027,1,19), date(2027,1,20))
+              async with async_playwright() as p:
+                  b = await p.chromium.launch()
+                  pg = await b.new_page()
+                  await gh._load(pg, url); await pg.wait_for_timeout(3000)
+                  t = await gh._text(pg)
+                  i = t.find("Vayalen"); print(t[:400]); print("----"); print(t[i-200:i+300])
+                  print("----"); print(gh._parse(t)[:8])
+          asyncio.run(main())
+          PY
+          python t.py
