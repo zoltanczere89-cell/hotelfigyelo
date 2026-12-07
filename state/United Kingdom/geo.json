@@ -206,5 +206,47 @@
     ]
    }
   ]
+ ],
+ "YHA Grasmere Butharlyp Howe": [],
+ "YHA Ilam Hall": [
+  [
+   40,
+   "EMA",
+   {
+    "name": "East Midlands Airport",
+    "lat": 52.8311,
+    "lon": -1.32806,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   46,
+   "MAN",
+   {
+    "name": "Manchester Airport",
+    "lat": 53.349375,
+    "lon": -2.279521,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "YHA Keswick": [],
+ "INNSiDE by Meliá Newcastle": [
+  [
+   9,
+   "NCL",
+   {
+    "name": "Newcastle International Airport",
+    "lat": 55.037958,
+    "lon": -1.689577,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }

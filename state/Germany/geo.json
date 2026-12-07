@@ -59,5 +59,19 @@
     ]
    }
   ]
+ ],
+ "Mercure Hotel & Residenz Berlin Checkpoint Charlie": [
+  [
+   18,
+   "BER",
+   {
+    "name": "Berlin Brandenburg Airport",
+    "lat": 52.361738,
+    "lon": 13.502341,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }

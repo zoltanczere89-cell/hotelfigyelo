@@ -28,5 +28,50 @@
     ]
    }
   ]
+ ],
+ "Limanaki Beach Hotel": [
+  [
+   36,
+   "LCA",
+   {
+    "name": "Larnaca International Airport",
+    "lat": 34.875099,
+    "lon": 33.624901,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ],
+ "SPACIOUS SERVICED SUITES IN LARNACA | LIV URBAN SUITES": null,
+ "Atlantis Gardens": [
+  [
+   33,
+   "LCA",
+   {
+    "name": "Larnaca International Airport",
+    "lat": 34.875099,
+    "lon": 33.624901,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ],
+ "Alexander The Great Beach Hotel": [
+  [
+   7,
+   "PFO",
+   {
+    "name": "Paphos International Airport",
+    "lat": 34.717999,
+    "lon": 32.485699,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }

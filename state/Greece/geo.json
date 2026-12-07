@@ -210,5 +210,45 @@
     ]
    }
   ]
+ ],
+ "Island Boutique Hotel": [
+  [
+   13,
+   "RHO",
+   {
+    "name": "Rhodes International Airport \"Diagoras\"",
+    "lat": 36.405399,
+    "lon": 28.086201,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   59,
+   "DLM",
+   {
+    "name": "Dalaman International Airport",
+    "lat": 36.7131,
+    "lon": 28.7925,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Still Athens": [
+  [
+   20,
+   "ATH",
+   {
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "lat": 37.936401,
+    "lon": 23.9445,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }

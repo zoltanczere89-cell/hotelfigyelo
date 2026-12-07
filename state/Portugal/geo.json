@@ -160,5 +160,33 @@
   ]
  ],
  "The Village - Praia D'el Rey Golf & Beach Resort": null,
- "Pousada Convento Beja": []
+ "Pousada Convento Beja": [],
+ "The Navigator Ocean Heights Albufeira": [
+  [
+   21,
+   "FAO",
+   {
+    "name": "Faro - Gago Coutinho International Airport",
+    "lat": 37.015909,
+    "lon": -7.970939,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "RM The Hotel Experience": [
+  [
+   36,
+   "LIS",
+   {
+    "name": "Lisbon Humberto Delgado Airport",
+    "lat": 38.7813,
+    "lon": -9.13592,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
 }

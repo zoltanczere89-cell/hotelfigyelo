@@ -296,5 +296,34 @@
  ],
  "Concept Royal": [],
  "Falaylar": [],
- "Teymur Continental Hotel": null
+ "Teymur Continental Hotel": null,
+ "The G Hotels Istanbul": [
+  [
+   29,
+   "IST",
+   {
+    "name": "İstanbul Airport",
+    "lat": 41.274874,
+    "lon": 28.732136,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ],
+  [
+   44,
+   "SAW",
+   {
+    "name": "Istanbul Sabiha Gökçen International Airport",
+    "lat": 40.898602,
+    "lon": 29.3092,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Grand Gülizar Otel": [],
+ "Zübeyde Hanım Alaçatı Otel": []
 }
