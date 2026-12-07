@@ -16,14 +16,15 @@ jobs:
           from playwright.async_api import async_playwright
           async def main():
               tpl = json.load(open("state/Austria/template.json"))
-              url = gh.patch_url(tpl, date(2027,1,19), date(2027,1,20))
               async with async_playwright() as p:
                   b = await p.chromium.launch()
                   pg = await b.new_page()
-                  await gh._load(pg, url); await pg.wait_for_timeout(3000)
-                  t = await gh._text(pg)
-                  i = t.find("Vayalen"); print(t[:400]); print("----"); print(t[i-200:i+300])
-                  print("----"); print(gh._parse(t)[:8])
+                  for k in [17,18,19,20,21,19]:
+                      url = gh.patch_url(tpl, date(2027,1,k), date(2027,1,k+1))
+                      res = await gh.fetch(pg, url, 1)
+                      v = [r for r in res if "Vayalen" in r["name"]]
+                      g = await pg.evaluate("() => [...document.querySelectorAll('[aria-label*=\\"guest\\" i],[aria-label*=\\"traveler\\" i]')].map(e=>e.getAttribute('aria-label')).slice(0,3)")
+                      print(k, v, res[:2], g, pg.url[-60:])
           asyncio.run(main())
           PY
           python t.py
