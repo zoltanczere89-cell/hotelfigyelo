@@ -23,8 +23,7 @@ jobs:
                       url = gh.patch_url(tpl, date(2027,1,k), date(2027,1,k+1))
                       res = await gh.fetch(pg, url, 1)
                       v = [r for r in res if "Vayalen" in r["name"]]
-                      g = await pg.evaluate("() => [...document.querySelectorAll('[aria-label*=\\"guest\\" i],[aria-label*=\\"traveler\\" i]')].map(e=>e.getAttribute('aria-label')).slice(0,3)")
-                      print(k, v, res[:2], g, pg.url[-60:])
+                      print("R", k, v, res[:2])
           asyncio.run(main())
           PY
           python t.py
