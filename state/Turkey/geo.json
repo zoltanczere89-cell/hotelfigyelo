@@ -325,5 +325,160 @@
   ]
  ],
  "Grand Gülizar Otel": [],
- "Zübeyde Hanım Alaçatı Otel": []
+ "Zübeyde Hanım Alaçatı Otel": [],
+ "Olea Suites Otel": [
+  [
+   54,
+   "SAW",
+   {
+    "name": "Istanbul Sabiha Gökçen International Airport",
+    "lat": 40.898602,
+    "lon": 29.3092,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Cappadocia Sweet Cave": [],
+ "Oza butik hotel": [
+  [
+   43,
+   "BJV",
+   {
+    "name": "Milas Bodrum International Airport",
+    "lat": 37.249314,
+    "lon": 27.66401,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Elite Hotel İstanbul Airport": [
+  [
+   10,
+   "IST",
+   {
+    "name": "İstanbul Airport",
+    "lat": 41.274874,
+    "lon": 28.732136,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ],
+  [
+   57,
+   "SAW",
+   {
+    "name": "Istanbul Sabiha Gökçen International Airport",
+    "lat": 40.898602,
+    "lon": 29.3092,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "LEAF PORT HOTEL": [
+  [
+   18,
+   "AYT",
+   {
+    "name": "Antalya International Airport",
+    "lat": 36.898701,
+    "lon": 30.800501,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ],
+ "Doc's Hotel Kemer": [
+  [
+   40,
+   "AYT",
+   {
+    "name": "Antalya International Airport",
+    "lat": 36.898701,
+    "lon": 30.800501,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ],
+ "Raven Suites Old City Istanbul": [
+  [
+   31,
+   "SAW",
+   {
+    "name": "Istanbul Sabiha Gökçen International Airport",
+    "lat": 40.898602,
+    "lon": 29.3092,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   36,
+   "IST",
+   {
+    "name": "İstanbul Airport",
+    "lat": 41.274874,
+    "lon": 28.732136,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ],
+ "Ten Apart Hotel": [
+  [
+   30,
+   "DLM",
+   {
+    "name": "Dalaman International Airport",
+    "lat": 36.7131,
+    "lon": 28.7925,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Garner Hotel Istanbul - Airport Arnavutkoy by IHG": [
+  [
+   9,
+   "IST",
+   {
+    "name": "İstanbul Airport",
+    "lat": 41.274874,
+    "lon": 28.732136,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ],
+  [
+   59,
+   "SAW",
+   {
+    "name": "Istanbul Sabiha Gökçen International Airport",
+    "lat": 40.898602,
+    "lon": 29.3092,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "MONS MASİUS HOTEL & CAFE TERAS": []
 }

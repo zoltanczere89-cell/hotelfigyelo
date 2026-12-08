@@ -248,5 +248,71 @@
     ]
    }
   ]
- ]
+ ],
+ "The Imperial": [
+  [
+   23,
+   "LHR",
+   {
+    "name": "London Heathrow Airport",
+    "lat": 51.470748,
+    "lon": -0.459909,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   40,
+   "LGW",
+   {
+    "name": "London Gatwick Airport",
+    "lat": 51.148744,
+    "lon": -0.185739,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   44,
+   "LTN",
+   {
+    "name": "London Luton Airport",
+    "lat": 51.874699,
+    "lon": -0.368333,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ],
+ "Village Hotel Sheffield": [
+  [
+   54,
+   "MAN",
+   {
+    "name": "Manchester Airport",
+    "lat": 53.349375,
+    "lon": -2.279521,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   56,
+   "EMA",
+   {
+    "name": "East Midlands Airport",
+    "lat": 52.8311,
+    "lon": -1.32806,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "The Ilchester Arms": []
 }
