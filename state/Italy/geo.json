@@ -47,5 +47,46 @@
   ]
  ],
  "Sant'Agostino Affittacamere": [],
- "Agriturismo dei Grippi": []
+ "Agriturismo dei Grippi": [],
+ "LA NUOVA GIRGENTI Bed & Breakfast (CIN IT084001B4PNWO4MN5)": [],
+ "Hotel Colomba D'Oro": [
+  [
+   40,
+   "SUF",
+   {
+    "name": "Lamezia Terme Sant'Eufemia International Airport",
+    "lat": 38.906214,
+    "lon": 16.246007,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Terra di Vento": [
+  [
+   4,
+   "QSR",
+   {
+    "name": "Salerno Costa d'Amalfi Airport",
+    "lat": 40.620399,
+    "lon": 14.9113,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   59,
+   "NAP",
+   {
+    "name": "Naples International Airport",
+    "lat": 40.886002,
+    "lon": 14.2908,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
 }

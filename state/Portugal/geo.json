@@ -188,5 +188,48 @@
     ]
    }
   ]
+ ],
+ "Castelo Santa Catarina": [],
+ "Vitória Village Hotel": [
+  [
+   13,
+   "OPO",
+   {
+    "name": "Francisco de Sá Carneiro Airport",
+    "lat": 41.2481002808,
+    "lon": -8.68138980865,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Noronha Lima Boutique Hotel - HostWise": [
+  [
+   53,
+   "OPO",
+   {
+    "name": "Francisco de Sá Carneiro Airport",
+    "lat": 41.2481002808,
+    "lon": -8.68138980865,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Pousada Viseu": [
+  [
+   60,
+   "OPO",
+   {
+    "name": "Francisco de Sá Carneiro Airport",
+    "lat": 41.2481002808,
+    "lon": -8.68138980865,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }
