@@ -284,7 +284,7 @@ def write_feed(hits, path=Path("deals.json")):
 
 
 def finish(hits, no_notify, done=None, failed=()):
-    hits.sort(key=lambda h: h["price"])
+    hits.sort(key=lambda h: (-(h.get("stars") or 0), h["price"]))
     best = {}
     for h in hits:
         best.setdefault((h["city"], h["hotel"]), h)
