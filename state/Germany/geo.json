@@ -77,5 +77,47 @@
  "AKZENT Waldhotel Rügen": [],
  "HOTEL DER LINDENHOF": [],
  "Hotel Rheinischer Hof": [],
- "Moin Hotel Cuxhaven": []
+ "Moin Hotel Cuxhaven": [],
+ "Bernsteinland Wendorf": null,
+ "City Hotel Isar-Residenz Appartement Hotel": [
+  [
+   33,
+   "MUC",
+   {
+    "name": "Munich Airport",
+    "lat": 48.353802,
+    "lon": 11.7861,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ],
+ "Best Western Plus BierKulturHotel Schwanen": [
+  [
+   50,
+   "FMM",
+   {
+    "name": "Memmingen Allgau Airport",
+    "lat": 47.988092,
+    "lon": 10.238248,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   59,
+   "STR",
+   {
+    "name": "Stuttgart Airport",
+    "lat": 48.689899,
+    "lon": 9.22196,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
 }

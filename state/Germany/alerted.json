@@ -24,7 +24,7 @@
  "Germany|Quartier 5|2027-01-03|5": 49445,
  "Germany|INNSiDE by Meliá Dresden|2027-01-12|5": 48859,
  "Germany|INNSiDE by Meliá Dresden|2027-01-13|5": 48612,
- "Germany|Parkhotel Oberhausen|2027-01-17|3": 25063,
+ "Germany|Parkhotel Oberhausen|2027-01-17|3": 24971,
  "Germany|Sleep Inn Hotel|2027-01-04|5": 48405,
  "Germany|Hotel Dreiländerbrücke|2027-01-05|4": 40147,
  "Germany|Sombea Hotel, Restaurant und Bar|2027-01-05|4": 42399,
@@ -58,5 +58,11 @@
  "Germany|Hotel Dreiländerbrücke|2027-01-11|5": 25005,
  "Germany|Hotel Dreiländerbrücke|2027-01-10|5": 26619,
  "Germany|Mercure Hotel & Residenz Berlin Checkpoint Charlie|2027-01-06|3": 41158,
- "Germany|Parkhotel Oberhausen|2027-05-23|3": 25020
+ "Germany|Parkhotel Oberhausen|2027-05-23|3": 25020,
+ "Germany|Parkhotel Oberhausen|2027-02-21|5": 22486,
+ "Germany|Parkhotel Oberhausen|2027-01-17|5": 22474,
+ "Germany|Parkhotel Oberhausen|2027-02-21|3": 24983,
+ "Germany|City Hotel Isar-Residenz Appartement Hotel|2027-02-20|3": 44457,
+ "Germany|Best Western Plus BierKulturHotel Schwanen|2027-02-20|3": 42648,
+ "Germany|Mercure Hotel & Residenz Berlin Checkpoint Charlie|2027-01-16|4": 40420
 }

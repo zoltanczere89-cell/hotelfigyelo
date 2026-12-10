@@ -340,5 +340,73 @@
     ]
    }
   ]
- ]
+ ],
+ "Village Hotel Bracknell": [
+  [
+   21,
+   "LHR",
+   {
+    "name": "London Heathrow Airport",
+    "lat": 51.470748,
+    "lon": -0.459909,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   47,
+   "LGW",
+   {
+    "name": "London Gatwick Airport",
+    "lat": 51.148744,
+    "lon": -0.185739,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   59,
+   "LTN",
+   {
+    "name": "London Luton Airport",
+    "lat": 51.874699,
+    "lon": -0.368333,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ],
+ "Hotel Indigo Cardiff by IHG": [
+  [
+   34,
+   "BRS",
+   {
+    "name": "Bristol Airport",
+    "lat": 51.382326,
+    "lon": -2.716453,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "CODE The Court": [
+  [
+   11,
+   "EDI",
+   {
+    "name": "Edinburgh Airport",
+    "lat": 55.950145,
+    "lon": -3.372288,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Phoenix Court Hotel": []
 }

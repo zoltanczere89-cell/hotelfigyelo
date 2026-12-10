@@ -231,5 +231,34 @@
     ]
    }
   ]
+ ],
+ "AP Aeroporto Porto": [],
+ "Hilton Vacation Club Vilar do Golf Algarve": [
+  [
+   5,
+   "FAO",
+   {
+    "name": "Faro - Gago Coutinho International Airport",
+    "lat": 37.015909,
+    "lon": -7.970939,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Flores Boutique Hotel & SPA": [
+  [
+   13,
+   "OPO",
+   {
+    "name": "Francisco de Sá Carneiro Airport",
+    "lat": 41.2481002808,
+    "lon": -8.68138980865,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }
