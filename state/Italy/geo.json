@@ -88,5 +88,46 @@
     ]
    }
   ]
- ]
+ ],
+ "Hotel Olimpico": [
+  [
+   4,
+   "QSR",
+   {
+    "name": "Salerno Costa d'Amalfi Airport",
+    "lat": 40.620399,
+    "lon": 14.9113,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   58,
+   "NAP",
+   {
+    "name": "Naples International Airport",
+    "lat": 40.886002,
+    "lon": 14.2908,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Hotel Estense": [
+  [
+   32,
+   "BLQ",
+   {
+    "name": "Bologna Guglielmo Marconi Airport",
+    "lat": 44.5354,
+    "lon": 11.2887,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "La Fortezza Alta": []
 }
