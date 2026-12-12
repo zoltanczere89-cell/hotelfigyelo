@@ -408,5 +408,32 @@
    }
   ]
  ],
- "Phoenix Court Hotel": []
+ "Phoenix Court Hotel": [],
+ "Cromer Country Club": [],
+ "Wychnor Park Country Club": [
+  [
+   31,
+   "EMA",
+   {
+    "name": "East Midlands Airport",
+    "lat": 52.8311,
+    "lon": -1.32806,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   33,
+   "BHX",
+   {
+    "name": "Birmingham Airport",
+    "lat": 52.453899,
+    "lon": -1.74803,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
 }

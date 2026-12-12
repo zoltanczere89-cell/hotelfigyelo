@@ -129,5 +129,31 @@
    }
   ]
  ],
- "La Fortezza Alta": []
+ "La Fortezza Alta": [],
+ "Relais La Torre": [
+  [
+   30,
+   "NAP",
+   {
+    "name": "Naples International Airport",
+    "lat": 40.886002,
+    "lon": 14.2908,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   47,
+   "QSR",
+   {
+    "name": "Salerno Costa d'Amalfi Airport",
+    "lat": 40.620399,
+    "lon": 14.9113,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
 }
