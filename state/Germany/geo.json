@@ -121,5 +121,31 @@
   ]
  ],
  "Sombea Hotel, Restaurant und Bar": null,
- "DasSchaffers - 4-Sterne-Hotel und Restaurant in Bad Mergentheim": []
+ "DasSchaffers - 4-Sterne-Hotel und Restaurant in Bad Mergentheim": [],
+ "Hotel am Augustinerplatz Köln": [
+  [
+   15,
+   "CGN",
+   {
+    "name": "Cologne Bonn Airport",
+    "lat": 50.865898,
+    "lon": 7.14274,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   42,
+   "DUS",
+   {
+    "name": "Düsseldorf Airport",
+    "lat": 51.289501,
+    "lon": 6.76678,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
 }

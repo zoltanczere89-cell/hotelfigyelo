@@ -589,5 +589,20 @@
     ]
    }
   ]
+ ],
+ "Quality Gold Suit": [
+  [
+   4,
+   "AYT",
+   {
+    "name": "Antalya International Airport",
+    "lat": 36.898701,
+    "lon": 30.800501,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
  ]
 }
