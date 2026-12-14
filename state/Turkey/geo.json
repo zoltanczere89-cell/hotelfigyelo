@@ -604,5 +604,75 @@
     ]
    }
   ]
+ ],
+ "Design Florya BayMari Suites": [
+  [
+   34,
+   "IST",
+   {
+    "name": "İstanbul Airport",
+    "lat": 41.274874,
+    "lon": 28.732136,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ],
+  [
+   43,
+   "SAW",
+   {
+    "name": "Istanbul Sabiha Gökçen International Airport",
+    "lat": 40.898602,
+    "lon": 29.3092,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Santana Resort Otel": [],
+ "White Pearl Apart Hotel": [
+  [
+   31,
+   "SAW",
+   {
+    "name": "Istanbul Sabiha Gökçen International Airport",
+    "lat": 40.898602,
+    "lon": 29.3092,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   36,
+   "IST",
+   {
+    "name": "İstanbul Airport",
+    "lat": 41.274874,
+    "lon": 28.732136,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ],
+ "regA hotel": [
+  [
+   15,
+   "AYT",
+   {
+    "name": "Antalya International Airport",
+    "lat": 36.898701,
+    "lon": 30.800501,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
  ]
 }

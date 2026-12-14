@@ -155,5 +155,48 @@
     ]
    }
   ]
+ ],
+ "Artisan Maison Palermo": [
+  [
+   24,
+   "PMO",
+   {
+    "name": "Falcone–Borsellino Airport",
+    "lat": 38.175999,
+    "lon": 13.091,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Hotel Cristallo": [
+  [
+   20,
+   "TRN",
+   {
+    "name": "Turin Airport",
+    "lat": 45.200802,
+    "lon": 7.64963,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Reception - Agriturismo Seiterre Tenuta San Leone": null,
+ "Casa castello": [
+  [
+   15,
+   "BGY",
+   {
+    "name": "Il Caravaggio International Airport",
+    "lat": 45.669362,
+    "lon": 9.708851,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }
