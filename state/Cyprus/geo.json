@@ -74,5 +74,32 @@
    }
   ]
  ],
- "Aliathon Resort": null
+ "Aliathon Resort": null,
+ "Alinea Primo Historic Center": [
+  [
+   51,
+   "PFO",
+   {
+    "name": "Paphos International Airport",
+    "lat": 34.717999,
+    "lon": 32.485699,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   58,
+   "LCA",
+   {
+    "name": "Larnaca International Airport",
+    "lat": 34.875099,
+    "lon": 33.624901,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ]
 }

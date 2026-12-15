@@ -138,5 +138,19 @@
  "El Mirador de Limés": [],
  "Hotel ASA La Marina by SH Hoteles": [],
  "Hotel La Salve": [],
- "Suite The Way": null
+ "Suite The Way": null,
+ "Hotel Sierra Tejeda": [
+  [
+   42,
+   "AGP",
+   {
+    "name": "Málaga-Costa del Sol Airport",
+    "lat": 36.678234,
+    "lon": -4.500208,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
 }

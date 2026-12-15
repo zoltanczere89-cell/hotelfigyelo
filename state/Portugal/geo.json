@@ -291,5 +291,34 @@
     ]
    }
   ]
+ ],
+ "Líbere Porto Laranjais": null,
+ "Predicados do Douro Palace": [
+  [
+   12,
+   "OPO",
+   {
+    "name": "Francisco de Sá Carneiro Airport",
+    "lat": 41.2481002808,
+    "lon": -8.68138980865,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Vila Petra": [
+  [
+   24,
+   "FAO",
+   {
+    "name": "Faro - Gago Coutinho International Airport",
+    "lat": 37.015909,
+    "lon": -7.970939,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }

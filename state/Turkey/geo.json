@@ -674,5 +674,46 @@
     ]
    }
   ]
+ ],
+ "HAMİT HOTEL KIZILAY": [
+  [
+   26,
+   "ESB",
+   {
+    "name": "Esenboğa International Airport",
+    "lat": 40.128101,
+    "lon": 32.995098,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Premium Dem Hotel": [
+  [
+   9,
+   "IST",
+   {
+    "name": "İstanbul Airport",
+    "lat": 41.274874,
+    "lon": 28.732136,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ],
+  [
+   59,
+   "SAW",
+   {
+    "name": "Istanbul Sabiha Gökçen International Airport",
+    "lat": 40.898602,
+    "lon": 29.3092,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }
