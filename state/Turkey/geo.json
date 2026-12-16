@@ -715,5 +715,33 @@
     ]
    }
   ]
+ ],
+ "Bayrak Grand Hotel": [],
+ "Shining Star Hotel": [
+  [
+   31,
+   "SAW",
+   {
+    "name": "Istanbul Sabiha Gökçen International Airport",
+    "lat": 40.898602,
+    "lon": 29.3092,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   36,
+   "IST",
+   {
+    "name": "İstanbul Airport",
+    "lat": 41.274874,
+    "lon": 28.732136,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
  ]
 }

@@ -320,5 +320,19 @@
     ]
    }
   ]
+ ],
+ "Peralux Apartamentos": [
+  [
+   35,
+   "FAO",
+   {
+    "name": "Faro - Gago Coutinho International Airport",
+    "lat": 37.015909,
+    "lon": -7.970939,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }

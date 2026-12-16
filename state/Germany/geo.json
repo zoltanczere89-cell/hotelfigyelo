@@ -149,5 +149,20 @@
   ]
  ],
  "Hotel ALMA am Anger": [],
- "Hotel Central Hof": []
+ "Hotel Central Hof": [],
+ "Innspire Hotel": [
+  [
+   35,
+   "MUC",
+   {
+    "name": "Munich Airport",
+    "lat": 48.353802,
+    "lon": 11.7861,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ]
 }
