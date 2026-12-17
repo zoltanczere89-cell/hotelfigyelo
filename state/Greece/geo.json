@@ -265,5 +265,34 @@
    }
   ]
  ],
- "Akti Vigla Premium": []
+ "Akti Vigla Premium": [],
+ "Anima Deluxe Suites": [],
+ "Aquila Atlantis Hotel": [
+  [
+   4,
+   "HER",
+   {
+    "name": "Heraklion International Nikos Kazantzakis Airport",
+    "lat": 35.339699,
+    "lon": 25.1803,
+    "from": [
+     "DEB"
+    ]
+   }
+  ]
+ ],
+ "11 Enteka Acropolis Suites": [
+  [
+   19,
+   "ATH",
+   {
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "lat": 37.936401,
+    "lon": 23.9445,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
 }

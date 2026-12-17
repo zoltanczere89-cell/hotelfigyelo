@@ -435,5 +435,31 @@
     ]
    }
   ]
+ ],
+ "Maldron Hotel Liverpool": [
+  [
+   12,
+   "LPL",
+   {
+    "name": "Liverpool John Lennon Airport",
+    "lat": 53.334863,
+    "lon": -2.849637,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   47,
+   "MAN",
+   {
+    "name": "Manchester Airport",
+    "lat": 53.349375,
+    "lon": -2.279521,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }

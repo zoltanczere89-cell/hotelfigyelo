@@ -334,5 +334,33 @@
     ]
    }
   ]
+ ],
+ "Quinta da Bicuda | Cascais": [
+  [
+   29,
+   "LIS",
+   {
+    "name": "Lisbon Humberto Delgado Airport",
+    "lat": 38.7813,
+    "lon": -9.13592,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Pousada Viana do Castelo": [
+  [
+   52,
+   "OPO",
+   {
+    "name": "Francisco de Sá Carneiro Airport",
+    "lat": 41.2481002808,
+    "lon": -8.68138980865,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }

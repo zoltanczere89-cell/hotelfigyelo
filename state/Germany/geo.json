@@ -164,5 +164,20 @@
     ]
    }
   ]
+ ],
+ "Hotel Suitess": [],
+ "Hotel Adler Asperg": [
+  [
+   25,
+   "STR",
+   {
+    "name": "Stuttgart Airport",
+    "lat": 48.689899,
+    "lon": 9.22196,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }
