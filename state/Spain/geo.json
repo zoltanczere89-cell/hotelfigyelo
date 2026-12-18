@@ -153,5 +153,20 @@
    }
   ]
  ],
- "Olée Holiday Rentals by Fuerte Group": null
+ "Olée Holiday Rentals by Fuerte Group": null,
+ "BiBo Suites Palacio de Portago": null,
+ "Spirit Hotel Gran Bilbao": [
+  [
+   6,
+   "BIO",
+   {
+    "name": "Bilbao Airport",
+    "lat": 43.301102,
+    "lon": -2.91061,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
 }

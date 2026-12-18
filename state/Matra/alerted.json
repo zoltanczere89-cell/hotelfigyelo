@@ -225,7 +225,7 @@
  "Matra|Royal Club Hotel Visegrád|2027-04-19|4": 48327,
  "Matra|The Amberlyn Suite Hotel|2027-04-18|3": 42548,
  "Matra|The Amberlyn Suite Hotel|2027-03-04|3": 37952,
- "Matra|Park Hotel Bükfürdő|2027-03-04|3": 49975,
+ "Matra|Park Hotel Bükfürdő|2027-03-04|3": 49805,
  "Matra|The Amberlyn Suite Hotel|2027-03-05|3": 37430,
  "Matra|Park Hotel Bükfürdő|2027-03-05|3": 49975,
  "Matra|Komló Hotel - Gyula|2027-01-07|4": 34840,
@@ -244,9 +244,15 @@
  "Matra|Hotel Panoramahof Loipersdorf|2027-01-06|6": 43912,
  "Matra|Komló Hotel - Gyula|2027-01-07|6": 34334,
  "Matra|Komló Hotel - Gyula|2027-01-04|7": 37164,
- "Matra|Hotel Panoramahof Loipersdorf|2027-01-04|7": 45808,
+ "Matra|Hotel Panoramahof Loipersdorf|2027-01-04|7": 45657,
  "Matra|Komló Hotel - Gyula|2027-01-05|7": 34191,
  "Matra|Hotel Panoramahof Loipersdorf|2027-01-05|7": 43958,
  "Matra|Komló Hotel - Gyula|2027-01-06|7": 34191,
- "Matra|Komló Hotel - Gyula|2027-01-07|7": 34191
+ "Matra|Komló Hotel - Gyula|2027-01-07|7": 34191,
+ "Matra|Komló Hotel - Gyula|2027-01-04|3": 33221,
+ "Matra|Komló Hotel - Gyula|2027-01-04|4": 33221,
+ "Matra|Hotel Panoramahof Loipersdorf|2027-01-04|6": 48202,
+ "Matra|Hotel Panoramahof Loipersdorf|2027-01-02|7": 49342,
+ "Matra|Mercure Oradea|2027-01-03|7": 38357,
+ "Matra|Hotel Panoramahof Loipersdorf|2027-01-03|7": 47498
 }

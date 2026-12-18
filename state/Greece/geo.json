@@ -294,5 +294,34 @@
     ]
    }
   ]
+ ],
+ "Aelia Luxury Suites": [],
+ "ASTIKON Xenofontos Suites": [
+  [
+   19,
+   "ATH",
+   {
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "lat": 37.936401,
+    "lon": 23.9445,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Cubes On The Beach": [
+  [
+   6,
+   "ATH",
+   {
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "lat": 37.936401,
+    "lon": 23.9445,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }

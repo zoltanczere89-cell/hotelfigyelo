@@ -362,5 +362,19 @@
     ]
    }
   ]
+ ],
+ "Quinta Solar da Portela": [
+  [
+   56,
+   "FAO",
+   {
+    "name": "Faro - Gago Coutinho International Airport",
+    "lat": 37.015909,
+    "lon": -7.970939,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }

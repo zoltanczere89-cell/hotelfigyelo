@@ -198,5 +198,19 @@
     ]
    }
   ]
+ ],
+ "Hotel Feldberg 4 stelle Riccione": [
+  [
+   2,
+   "RMI",
+   {
+    "name": "Federico Fellini International Airport",
+    "lat": 44.020024,
+    "lon": 12.612198,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }

@@ -786,5 +786,20 @@
     ]
    }
   ]
+ ],
+ "Sky Luxe Hotel Konyaaltı": [
+  [
+   15,
+   "AYT",
+   {
+    "name": "Antalya International Airport",
+    "lat": 36.898701,
+    "lon": 30.800501,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
  ]
 }

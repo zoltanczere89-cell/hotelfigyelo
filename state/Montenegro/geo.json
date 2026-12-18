@@ -105,5 +105,20 @@
     ]
    }
   ]
- ]
+ ],
+ "Hotel & Restaurant Aquilo****": [
+  [
+   30,
+   "TGD",
+   {
+    "name": "Podgorica Airport / Podgorica Golubovci Airbase",
+    "lat": 42.359402,
+    "lon": 19.2519,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Etno Village Izlazak": []
 }
