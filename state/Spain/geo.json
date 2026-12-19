@@ -168,5 +168,19 @@
     ]
    }
   ]
+ ],
+ "Lindala Natural": [
+  [
+   13,
+   "VLC",
+   {
+    "name": "Valencia Airport",
+    "lat": 39.489162,
+    "lon": -0.480961,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }

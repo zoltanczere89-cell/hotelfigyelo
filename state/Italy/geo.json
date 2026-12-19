@@ -212,5 +212,20 @@
     ]
    }
   ]
- ]
+ ],
+ "Ai Vicerè - Bed and Breakfast": [
+  [
+   24,
+   "PMO",
+   {
+    "name": "Falcone–Borsellino Airport",
+    "lat": 38.175999,
+    "lon": 13.091,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Hotel Belvedere Salento": []
 }

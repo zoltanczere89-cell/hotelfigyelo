@@ -323,5 +323,34 @@
     ]
    }
   ]
+ ],
+ "Cavo Seaside Suites": [
+  [
+   33,
+   "CHQ",
+   {
+    "name": "Chania International Airport",
+    "lat": 35.531207,
+    "lon": 24.150673,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ],
+ "Hestia - Averof 7": [
+  [
+   20,
+   "ATH",
+   {
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "lat": 37.936401,
+    "lon": 23.9445,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }
