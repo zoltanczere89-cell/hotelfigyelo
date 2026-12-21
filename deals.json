@@ -88,21 +88,6 @@
   "found": "2026-12-14"
  },
  {
-  "hotel": "Homey Airport Hotel",
-  "stars": 4,
-  "place": "Turkey",
-  "checkin": "2026-12-21",
-  "nights": 5,
-  "perNight": 15637,
-  "median": 31899,
-  "link": "https://www.google.com/travel/search?q=hotels+in+Turkey&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaUwo1EjEyJTB4MTRiMDE1NWM5NjRmMjY3MToweDQwZDlkYmQ0MmE2MjVmMmE6CFTDvHJraXllGgASGhIUCgcI6g8QDBgVEgcI6g8QDBgaGAUyAggBKhUKCxICBAUoAzoDSFVGGgAiAhgBKAk&qs=CAEyJ0Noa0k0NVhDLUplTGtJRWNHZzB2Wnk4eE1YTjVNM2gyY21vMUVBRTgNSAA&ap=MAG6AQZwcmljZXM",
-  "flight": null,
-  "airline": null,
-  "airport": "IST",
-  "total": null,
-  "found": "2026-12-13"
- },
- {
   "hotel": "Ten Apart Hotel",
   "stars": 4,
   "place": "Turkey",
@@ -213,14 +198,14 @@
   "place": "Spain",
   "checkin": "2027-02-14",
   "nights": 4,
-  "perNight": 16725,
-  "median": 27971,
+  "perNight": 16611,
+  "median": 32018,
   "link": "https://www.google.com/travel/search?q=hotels+in+Spain&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaTwoxEi0yJDB4YzQyZTM3ODMyNjFiYzhiOjB4YTZlYzJjOTQwNzY4YTNlYzoFU3BhaW4aABIaEhQKBwjrDxACGA4SBwjrDxACGBIYBDICCAEqGQoPEgIEBSgDOgNIVUZiAggBGgAiAhgBKAk&qs=CAEyKENob0l5X0dTNk9TZzlkRHlBUm9OTDJjdk1URnNaRFUwTTJ3NWJSQUI4DUgA&ap=MAG6AQZwcmljZXM",
   "flight": null,
   "airline": null,
   "airport": "BIO",
   "total": null,
-  "found": "2026-12-20"
+  "found": "2026-12-21"
  },
  {
   "hotel": "Maistra Select Belvedere Resort",
@@ -582,21 +567,6 @@
   "found": "2026-12-07"
  },
  {
-  "hotel": "The Navigator Ocean Heights Albufeira",
-  "stars": 4,
-  "place": "Portugal",
-  "checkin": "2026-12-21",
-  "nights": 5,
-  "perNight": 19625,
-  "median": 44124,
-  "link": "https://www.google.com/travel/search?q=hotels+in+Portugal&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaUgo0EjAyJDB4YjMyMjQyZGJmNDIyNmQ1OjB4MmFiODRiMDkxYzRlZjA0MToIUG9ydHVnYWwaABIaEhQKBwjqDxAMGBUSBwjqDxAMGBoYBTICCAEqGQoPEgIEBSgDOgNIVUZiAggBGgAiAhgBKAk&qs=CAEyKENob0lzby05N3N5M2dQQ3pBUm9OTDJjdk1URjNPVGhuTlRCNU5CQUI4DUgA&ap=MAG6AQZwcmljZXM",
-  "flight": null,
-  "airline": null,
-  "airport": "FAO",
-  "total": null,
-  "found": "2026-12-10"
- },
- {
   "hotel": "Hestia - Averof 7",
   "stars": 4,
   "place": "Greece",
@@ -610,6 +580,21 @@
   "airport": "ATH",
   "total": null,
   "found": "2026-12-19"
+ },
+ {
+  "hotel": "3 Peaks Bunkroom",
+  "stars": 4,
+  "place": "United Kingdom",
+  "checkin": "2027-01-18",
+  "nights": 7,
+  "perNight": 19834,
+  "median": 31509,
+  "link": "https://www.google.com/travel/search?q=hotels+in+United+Kingdom&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaWAo6EjYyJDB4MjVhM2IxMTQyYzc5MWE5OjB4YzRmOGEwNDMzMjg4MjU3YToOVW5pdGVkIEtpbmdkb20aABIaEhQKBwjrDxABGBISBwjrDxABGBkYBzICCAEqFQoLEgIEBSgDOgNIVUYaACICGAEoCQ&qs=CAEyJ0Noa0l3YVBldXNibS1xYlZBUm9NTDJjdk1YQndNblI1ZW5RekVBRTgNSAA&ap=MAG6AQZwcmljZXM",
+  "flight": null,
+  "airline": null,
+  "airport": "LBA",
+  "total": null,
+  "found": "2026-12-21"
  },
  {
   "hotel": "Oza butik hotel",
@@ -640,21 +625,6 @@
   "airport": "BJV",
   "total": null,
   "found": "2026-12-14"
- },
- {
-  "hotel": "Oza butik hotel",
-  "stars": 4,
-  "place": "Turkey",
-  "checkin": "2026-12-21",
-  "nights": 4,
-  "perNight": 19920,
-  "median": 33172,
-  "link": "https://www.google.com/travel/search?q=hotels+in+Turkey&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaUwo1EjEyJTB4MTRiMDE1NWM5NjRmMjY3MToweDQwZDlkYmQ0MmE2MjVmMmE6CFTDvHJraXllGgASGhIUCgcI6g8QDBgVEgcI6g8QDBgZGAQyAggBKhUKCxICBAUoAzoDSFVGGgAiAhgBKAk&qs=CAEyKENob0lxdG1Nci15WWt0cnFBUm9OTDJjdk1URm1iVFV6TUdwZlpCQUI4DUgA&ap=MAG6AQZwcmljZXM",
-  "flight": null,
-  "airline": null,
-  "airport": "BJV",
-  "total": null,
-  "found": "2026-12-08"
  },
  {
   "hotel": "Connect Suites",
@@ -730,6 +700,21 @@
   "airport": "BIO",
   "total": null,
   "found": "2026-12-07"
+ },
+ {
+  "hotel": "Veneziano Boutique Hotel",
+  "stars": 4,
+  "place": "Greece",
+  "checkin": "2026-12-28",
+  "nights": 3,
+  "perNight": 20433,
+  "median": 32466,
+  "link": "https://www.google.com/travel/search?q=hotels+in+Greece&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaUQozEi8yJTB4MTM1YjRhYzcxMTcxNmM2MzoweDM2M2ExNzc1ZGM5YTJkMWQ6BkdyZWVjZRoAEhoSFAoHCOoPEAwYHBIHCOoPEAwYHxgDMgIIASoZCg8SAgQFKAM6A0hVRmICCAEaACICGAEoCQ&qs=CAEyKENob0ktNi1naTVLSnc2bmhBUm9OTDJjdk1URmtaakI2T1hBMmRCQUI4DUgA&ap=MAG6AQZwcmljZXM",
+  "flight": null,
+  "airline": null,
+  "airport": "HER",
+  "total": null,
+  "found": "2026-12-21"
  },
  {
   "hotel": "B48 Abando",
@@ -837,19 +822,19 @@
   "found": "2026-12-15"
  },
  {
-  "hotel": "Corso Hotel Pécs",
+  "hotel": "Maistra Select Belvedere Resort",
   "stars": 4,
-  "place": "Pecs",
-  "checkin": "2027-01-04",
+  "place": "Croatia",
+  "checkin": "2027-04-06",
   "nights": 3,
-  "perNight": 21153,
-  "median": 31094,
-  "link": "https://www.google.com/travel/search?q=hotels+in+Pecs&hl=en&gl=hu&curr=HUF&ts=CAESCgoCCAMKAggDEAEaNAoWEhIKCS9tLzAxZjF0eToFUMOpY3MaABIaEhQKBwjrDxABGAQSBwjrDxABGAcYAzICEAAqFQoLEgIEBSgDOgNIVUYaACICGAEoCQ&qs=CAEyJkNoZ0l6NzZtMGUtSjdvN09BUm9MTDJjdk1YUm1jSFF4TWpJUUFROA1IAA&ap=MAG6AQZwcmljZXM",
+  "perNight": 21122,
+  "median": 73506,
+  "link": "https://www.google.com/travel/search?q=hotels+in+Croatia&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaUgo0EjAyJTB4MTMzNDQxMDgwYWRkOTVlZDoweGEwZjNjMDI0ZTE2NjFiN2Y6B0Nyb2F0aWEaABIaEhQKBwjrDxAEGAYSBwjrDxAEGAkYAzICCAEqGQoPEgIEBSgDOgNIVUZiAggBGgAiAhgBKAk&qs=CAEyJkNoZ0kwNkhBN3FHbnI3NnFBUm9MTDJjdk1YUmtZM0ZqTW5RUUFROA1IAA&ap=MAG6AQZwcmljZXM",
   "flight": null,
   "airline": null,
   "airport": null,
   "total": null,
-  "found": "2026-12-15"
+  "found": "2026-12-21"
  },
  {
   "hotel": "3 Peaks Bunkroom",
@@ -927,21 +912,6 @@
   "found": "2026-12-15"
  },
  {
-  "hotel": "Maistra Select Belvedere Resort",
-  "stars": 4,
-  "place": "Croatia",
-  "checkin": "2027-04-06",
-  "nights": 3,
-  "perNight": 21274,
-  "median": 84117,
-  "link": "https://www.google.com/travel/search?q=hotels+in+Croatia&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaUgo0EjAyJTB4MTMzNDQxMDgwYWRkOTVlZDoweGEwZjNjMDI0ZTE2NjFiN2Y6B0Nyb2F0aWEaABIaEhQKBwjrDxAEGAYSBwjrDxAEGAkYAzICCAEqGQoPEgIEBSgDOgNIVUZiAggBGgAiAhgBKAk&qs=CAEyJkNoZ0kwNkhBN3FHbnI3NnFBUm9MTDJjdk1YUmtZM0ZqTW5RUUFROA1IAA&ap=MAG6AQZwcmljZXM",
-  "flight": null,
-  "airline": null,
-  "airport": null,
-  "total": null,
-  "found": "2026-12-09"
- },
- {
   "hotel": "Elite Hotel İstanbul Airport",
   "stars": 5,
   "place": "Turkey",
@@ -1017,6 +987,21 @@
   "found": "2026-12-20"
  },
  {
+  "hotel": "Elliot Neapoli, Athens",
+  "stars": 4,
+  "place": "Greece",
+  "checkin": "2027-01-13",
+  "nights": 3,
+  "perNight": 21545,
+  "median": 30238,
+  "link": "https://www.google.com/travel/search?q=hotels+in+Greece&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaUQozEi8yJTB4MTM1YjRhYzcxMTcxNmM2MzoweDM2M2ExNzc1ZGM5YTJkMWQ6BkdyZWVjZRoAEhoSFAoHCOsPEAEYDRIHCOsPEAEYEBgDMgIIASoZCg8SAgQFKAM6A0hVRmICCAEaACICGAEoCQ&qs=CAEyKENob0lsOWlLc05xSnBObUtBUm9OTDJjdk1URjJOakZ0Wm1ad2VCQUI4DUgA&ap=MAG6AQZwcmljZXM",
+  "flight": null,
+  "airline": null,
+  "airport": "ATH",
+  "total": null,
+  "found": "2026-12-21"
+ },
+ {
   "hotel": "Corso Hotel Pécs",
   "stars": 4,
   "place": "Pecs",
@@ -1047,6 +1032,21 @@
   "found": "2026-12-16"
  },
  {
+  "hotel": "Perinthos Hotel",
+  "stars": 4,
+  "place": "Greece",
+  "checkin": "2027-01-09",
+  "nights": 5,
+  "perNight": 22044,
+  "median": 27854,
+  "link": "https://www.google.com/travel/search?q=hotels+in+Greece&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaUQozEi8yJTB4MTM1YjRhYzcxMTcxNmM2MzoweDM2M2ExNzc1ZGM5YTJkMWQ6BkdyZWVjZRoAEhoSFAoHCOsPEAEYCRIHCOsPEAEYDhgFMgIIASoZCg8SAgQFKAM6A0hVRmICCAEaACICGAEoCQ&qs=CAEyJENoY0ltOUx5aUotSDhhTmlHZ3N2Wnk4eGRHZ3hlRGN6TkJBQjgNSAA&ap=MAG6AQZwcmljZXM",
+  "flight": null,
+  "airline": null,
+  "airport": "SKG",
+  "total": null,
+  "found": "2026-12-21"
+ },
+ {
   "hotel": "3 Peaks Bunkroom",
   "stars": 4,
   "place": "United Kingdom",
@@ -1060,21 +1060,6 @@
   "airport": "LBA",
   "total": null,
   "found": "2026-12-13"
- },
- {
-  "hotel": "Perinthos Hotel",
-  "stars": 4,
-  "place": "Greece",
-  "checkin": "2027-01-09",
-  "nights": 5,
-  "perNight": 22072,
-  "median": 27881,
-  "link": "https://www.google.com/travel/search?q=hotels+in+Greece&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaUQozEi8yJTB4MTM1YjRhYzcxMTcxNmM2MzoweDM2M2ExNzc1ZGM5YTJkMWQ6BkdyZWVjZRoAEhoSFAoHCOsPEAEYCRIHCOsPEAEYDhgFMgIIASoZCg8SAgQFKAM6A0hVRmICCAEaACICGAEoCQ&qs=CAEyJENoY0ltOUx5aUotSDhhTmlHZ3N2Wnk4eGRHZ3hlRGN6TkJBQjgNSAA&ap=MAG6AQZwcmljZXM",
-  "flight": null,
-  "airline": null,
-  "airport": "SKG",
-  "total": null,
-  "found": "2026-12-19"
  },
  {
   "hotel": "Jardim do Vau",
@@ -1272,21 +1257,6 @@
   "found": "2026-12-20"
  },
  {
-  "hotel": "Litros Hotel & Spa",
-  "stars": 4,
-  "place": "Turkey",
-  "checkin": "2026-12-21",
-  "nights": 3,
-  "perNight": 22709,
-  "median": 29812,
-  "link": "https://www.google.com/travel/search?q=hotels+in+Turkey&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaUwo1EjEyJTB4MTRiMDE1NWM5NjRmMjY3MToweDQwZDlkYmQ0MmE2MjVmMmE6CFTDvHJraXllGgASGhIUCgcI6g8QDBgVEgcI6g8QDBgYGAMyAggBKhUKCxICBAUoAzoDSFVGGgAiAhgBKAk&qs=CAEyJ0Noa0lnZTZNaDgzeXBxRmhHZzB2Wnk4eE1YSnVhSFp5WkRsckVBRTgNSAA&ap=MAG6AQZwcmljZXM",
-  "flight": null,
-  "airline": null,
-  "airport": "IST",
-  "total": null,
-  "found": "2026-12-08"
- },
- {
   "hotel": "YHA Hartington Hall",
   "stars": 4,
   "place": "United Kingdom",
@@ -1331,6 +1301,21 @@
   "found": "2026-12-04"
  },
  {
+  "hotel": "YHA Hartington Hall",
+  "stars": 4,
+  "place": "United Kingdom",
+  "checkin": "2027-01-19",
+  "nights": 3,
+  "perNight": 22848,
+  "median": 31072,
+  "link": "https://www.google.com/travel/search?q=hotels+in+United+Kingdom&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaWAo6EjYyJDB4MjVhM2IxMTQyYzc5MWE5OjB4YzRmOGEwNDMzMjg4MjU3YToOVW5pdGVkIEtpbmdkb20aABIaEhQKBwjrDxABGBMSBwjrDxABGBYYAzICCAEqFQoLEgIEBSgDOgNIVUYaACICGAEoCQ&qs=CAEyI0NoWUlpcUx0LU9HOWlNNGJHZ292YlM4d05YQmlZekUzRUFFOA1IAA&ap=MAG6AQZwcmljZXM",
+  "flight": null,
+  "airline": null,
+  "airport": "MAN",
+  "total": null,
+  "found": "2026-12-21"
+ },
+ {
   "hotel": "Casa castello",
   "stars": 4,
   "place": "Italy",
@@ -1344,6 +1329,21 @@
   "airport": "BGY",
   "total": null,
   "found": "2026-12-14"
+ },
+ {
+  "hotel": "Corso Hotel Pécs",
+  "stars": 4,
+  "place": "Pecs",
+  "checkin": "2027-01-04",
+  "nights": 4,
+  "perNight": 22982,
+  "median": 33823,
+  "link": "https://www.google.com/travel/search?q=hotels+in+Pecs&hl=en&gl=hu&curr=HUF&ts=CAESCgoCCAMKAggDEAEaNAoWEhIKCS9tLzAxZjF0eToFUMOpY3MaABIaEhQKBwjrDxABGAQSBwjrDxABGAgYBDICEAAqFQoLEgIEBSgDOgNIVUYaACICGAEoCQ&qs=CAEyJkNoZ0l6NzZtMGUtSjdvN09BUm9MTDJjdk1YUm1jSFF4TWpJUUFROA1IAA&ap=MAG6AQZwcmljZXM",
+  "flight": null,
+  "airline": null,
+  "airport": null,
+  "total": null,
+  "found": "2026-12-21"
  },
  {
   "hotel": "TROPICAL SOL",
@@ -1374,21 +1374,6 @@
   "airport": "IST",
   "total": null,
   "found": "2026-12-07"
- },
- {
-  "hotel": "Wolf Suites Butik Otel",
-  "stars": 4,
-  "place": "Turkey",
-  "checkin": "2026-12-21",
-  "nights": 3,
-  "perNight": 23232,
-  "median": 32781,
-  "link": "https://www.google.com/travel/search?q=hotels+in+Turkey&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaUwo1EjEyJTB4MTRiMDE1NWM5NjRmMjY3MToweDQwZDlkYmQ0MmE2MjVmMmE6CFTDvHJraXllGgASGhIUCgcI6g8QDBgVEgcI6g8QDBgYGAMyAggBKhUKCxICBAUoAzoDSFVGGgAiAhgBKAk&qs=CAEyJ0Noa0kxcl9ZbWRuYWo4ZGRHZzB2Wnk4eE1YTjBkbVpmT1dnNUVBRTgNSAA&ap=MAG6AQZwcmljZXM",
-  "flight": null,
-  "airline": null,
-  "airport": "AYT",
-  "total": null,
-  "found": "2026-12-13"
  },
  {
   "hotel": "TROPICAL SOL",
@@ -1495,6 +1480,21 @@
   "found": "2026-12-04"
  },
  {
+  "hotel": "Pestana Alvor Park",
+  "stars": 4,
+  "place": "Portugal",
+  "checkin": "2027-01-11",
+  "nights": 7,
+  "perNight": 23967,
+  "median": 30843,
+  "link": "https://www.google.com/travel/search?q=hotels+in+Portugal&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaUgo0EjAyJDB4YjMyMjQyZGJmNDIyNmQ1OjB4MmFiODRiMDkxYzRlZjA0MToIUG9ydHVnYWwaABIaEhQKBwjrDxABGAsSBwjrDxABGBIYBzICCAEqGQoPEgIEBSgDOgNIVUZiAggBGgAiAhgBKAk&qs=CAEyJ0Noa0lvc3J4dVBQUHY0RG1BUm9NTDJjdk1XaGpNbXg0Wm5jMkVBRTgNSAA&ap=MAG6AQZwcmljZXM",
+  "flight": null,
+  "airline": null,
+  "airport": "FAO",
+  "total": null,
+  "found": "2026-12-21"
+ },
+ {
   "hotel": "Litros Hotel & Spa",
   "place": "Turkey",
   "checkin": "2027-01-17",
@@ -1520,21 +1520,6 @@
   "flight": null,
   "airline": null,
   "airport": "IST",
-  "total": null,
-  "found": "2026-12-19"
- },
- {
-  "hotel": "Pestana Alvor Park",
-  "stars": 4,
-  "place": "Portugal",
-  "checkin": "2027-01-11",
-  "nights": 7,
-  "perNight": 23997,
-  "median": 30873,
-  "link": "https://www.google.com/travel/search?q=hotels+in+Portugal&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaUgo0EjAyJDB4YjMyMjQyZGJmNDIyNmQ1OjB4MmFiODRiMDkxYzRlZjA0MToIUG9ydHVnYWwaABIaEhQKBwjrDxABGAsSBwjrDxABGBIYBzICCAEqGQoPEgIEBSgDOgNIVUZiAggBGgAiAhgBKAk&qs=CAEyJ0Noa0lvc3J4dVBQUHY0RG1BUm9NTDJjdk1XaGpNbXg0Wm5jMkVBRTgNSAA&ap=MAG6AQZwcmljZXM",
-  "flight": null,
-  "airline": null,
-  "airport": "FAO",
   "total": null,
   "found": "2026-12-19"
  },
@@ -1868,21 +1853,6 @@
   "found": "2026-12-07"
  },
  {
-  "hotel": "Veneziano Boutique Hotel",
-  "stars": 4,
-  "place": "Greece",
-  "checkin": "2026-12-28",
-  "nights": 3,
-  "perNight": 25244,
-  "median": 34996,
-  "link": "https://www.google.com/travel/search?q=hotels+in+Greece&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaUQozEi8yJTB4MTM1YjRhYzcxMTcxNmM2MzoweDM2M2ExNzc1ZGM5YTJkMWQ6BkdyZWVjZRoAEhoSFAoHCOoPEAwYHBIHCOoPEAwYHxgDMgIIASoZCg8SAgQFKAM6A0hVRmICCAEaACICGAEoCQ&qs=CAEyKENob0ktNi1naTVLSnc2bmhBUm9OTDJjdk1URmtaakI2T1hBMmRCQUI4DUgA&ap=MAG6AQZwcmljZXM",
-  "flight": null,
-  "airline": null,
-  "airport": "HER",
-  "total": null,
-  "found": "2026-12-20"
- },
- {
   "hotel": "Bob W Athens Akadimia",
   "stars": 4,
   "place": "Greece",
@@ -1896,6 +1866,21 @@
   "airport": "ATH",
   "total": null,
   "found": "2026-12-05"
+ },
+ {
+  "hotel": "Allure Central Boutique Hotel",
+  "stars": 4,
+  "place": "Greece",
+  "checkin": "2027-01-13",
+  "nights": 3,
+  "perNight": 25390,
+  "median": 31950,
+  "link": "https://www.google.com/travel/search?q=hotels+in+Greece&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaUQozEi8yJTB4MTM1YjRhYzcxMTcxNmM2MzoweDM2M2ExNzc1ZGM5YTJkMWQ6BkdyZWVjZRoAEhoSFAoHCOsPEAEYDRIHCOsPEAEYEBgDMgIIASoZCg8SAgQFKAM6A0hVRmICCAEaACICGAEoCQ&qs=CAEyKENob0k5cXZxcXI3ZThyNy1BUm9OTDJjdk1URm5hRE0xYUhkemR4QUI4DUgA&ap=MAG6AQZwcmljZXM",
+  "flight": null,
+  "airline": null,
+  "airport": "PVK",
+  "total": null,
+  "found": "2026-12-21"
  },
  {
   "hotel": "Allure Central Boutique Hotel",
@@ -1941,21 +1926,6 @@
   "airport": "PVK",
   "total": null,
   "found": "2026-12-08"
- },
- {
-  "hotel": "Adele Boutique Hotel",
-  "stars": 4,
-  "place": "Pecs",
-  "checkin": "2026-12-21",
-  "nights": 3,
-  "perNight": 25761,
-  "median": 46315,
-  "link": "https://www.google.com/travel/search?q=hotels+in+Pecs&hl=en&gl=hu&curr=HUF&ts=CAESCgoCCAMKAggDEAEaNAoWEhIKCS9tLzAxZjF0eToFUMOpY3MaABIaEhQKBwjqDxAMGBUSBwjqDxAMGBgYAzICEAAqFQoLEgIEBSgDOgNIVUYaACICGAEoCQ&qs=CAEyJ0Noa0l5di1zeDR2QXRQWmpHZzB2Wnk4eE1XSjRNMncwZG5GZkVBRTgNSAA&ap=MAG6AQZwcmljZXM",
-  "flight": null,
-  "airline": null,
-  "airport": null,
-  "total": null,
-  "found": "2026-12-07"
  },
  {
   "hotel": "Central Square Heritage Hotel",
@@ -2152,6 +2122,21 @@
   "found": "2026-12-05"
  },
  {
+  "hotel": "Quinta Solar da Portela",
+  "stars": 4,
+  "place": "Portugal",
+  "checkin": "2027-01-11",
+  "nights": 5,
+  "perNight": 27210,
+  "median": 42619,
+  "link": "https://www.google.com/travel/search?q=hotels+in+Portugal&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaUgo0EjAyJDB4YjMyMjQyZGJmNDIyNmQ1OjB4MmFiODRiMDkxYzRlZjA0MToIUG9ydHVnYWwaABIaEhQKBwjrDxABGAsSBwjrDxABGBAYBTICCAEqGQoPEgIEBSgDOgNIVUZiAggBGgAiAhgBKAk&qs=CAEyJ0Noa0k2cjJTNks3LThaczZHZzB2Wnk4eE1XYzJOV2cxZDNSckVBRTgNSAA&ap=MAG6AQZwcmljZXM",
+  "flight": null,
+  "airline": null,
+  "airport": "FAO",
+  "total": null,
+  "found": "2026-12-21"
+ },
+ {
   "hotel": "Spirit Hotel Gran Bilbao",
   "stars": 4,
   "place": "Spain",
@@ -2225,6 +2210,21 @@
   "airport": "LPL",
   "total": null,
   "found": "2026-12-17"
+ },
+ {
+  "hotel": "Spirit Hotel Gran Bilbao",
+  "stars": 4,
+  "place": "Spain",
+  "checkin": "2027-01-10",
+  "nights": 3,
+  "perNight": 27509,
+  "median": 34678,
+  "link": "https://www.google.com/travel/search?q=hotels+in+Spain&hl=en&gl=hu&curr=HUF&ts=CAESFgoCCAMKAggDCgQIAhADCgQIAhAGEAEaTwoxEi0yJDB4YzQyZTM3ODMyNjFiYzhiOjB4YTZlYzJjOTQwNzY4YTNlYzoFU3BhaW4aABIaEhQKBwjrDxABGAoSBwjrDxABGA0YAzICCAEqGQoPEgIEBSgDOgNIVUZiAggBGgAiAhgBKAk&qs=CAESBENCST0yJ0Noa0lodV9BNVpEb19fVkRHZzB2Wnk4eE1XTXlPVFF4WW5SM0VBRTgNSAA&ap=MAG6AQZwcmljZXM",
+  "flight": null,
+  "airline": null,
+  "airport": "BIO",
+  "total": null,
+  "found": "2026-12-21"
  },
  {
   "hotel": "Spirit Hotel Gran Bilbao",

@@ -227,5 +227,19 @@
    }
   ]
  ],
- "Hotel Belvedere Salento": []
+ "Hotel Belvedere Salento": [],
+ "Settegrana": [
+  [
+   3,
+   "PMO",
+   {
+    "name": "Falcone–Borsellino Airport",
+    "lat": 38.175999,
+    "lon": 13.091,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
 }
