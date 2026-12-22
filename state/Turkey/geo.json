@@ -830,5 +830,47 @@
   ]
  ],
  "Breeze Of Cappadocia": [],
- "The Wings Hotels Collection": null
+ "The Wings Hotels Collection": null,
+ "Endican Beyazit Hotel": [
+  [
+   31,
+   "SAW",
+   {
+    "name": "Istanbul Sabiha Gökçen International Airport",
+    "lat": 40.898602,
+    "lon": 29.3092,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   35,
+   "IST",
+   {
+    "name": "İstanbul Airport",
+    "lat": 41.274874,
+    "lon": 28.732136,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ],
+ "Stile Suite Marine Apart Hotel": [
+  [
+   14,
+   "AYT",
+   {
+    "name": "Antalya International Airport",
+    "lat": 36.898701,
+    "lon": 30.800501,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ]
 }
