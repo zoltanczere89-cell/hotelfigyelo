@@ -182,5 +182,33 @@
  ],
  "Hotel Bestenheider Stuben": [],
  "Hotel Rathausglöckel": [],
- "Hotel Heidehof": []
+ "Hotel Heidehof": [],
+ "Hotel Azenberg Stuttgart": [
+  [
+   12,
+   "STR",
+   {
+    "name": "Stuttgart Airport",
+    "lat": 48.689899,
+    "lon": 9.22196,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "GINN City & Lounge Hotel Ravensburg": [
+  [
+   52,
+   "FMM",
+   {
+    "name": "Memmingen Allgau Airport",
+    "lat": 47.988092,
+    "lon": 10.238248,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
 }

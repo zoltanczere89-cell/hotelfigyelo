@@ -1,8 +1,4 @@
 {
- "Montenegro|Hotel Ponta Plaza|2026-12-22|3": 46144,
- "Montenegro|Hotel Ponta Plaza|2026-12-22|4": 46146,
- "Montenegro|Hotel Ponta Plaza|2026-12-22|5": 46145,
- "Montenegro|Hotel Ponta Plaza|2026-12-22|6": 46144,
  "Montenegro|Hotel Ponta Plaza|2026-12-23|3": 46144,
  "Montenegro|Hotel Ponta Plaza|2026-12-23|4": 46146,
  "Montenegro|Shell Boutique Hotel|2026-12-23|4": 48210,
@@ -32,7 +28,6 @@
  "Montenegro|Hotel Dapcevic|2027-01-26|3": 24443,
  "Montenegro|Hotel Dapcevic|2027-01-26|4": 24569,
  "Montenegro|Hotel Dapcevic|2027-01-26|5": 24443,
- "Montenegro|Hotel Dapcevic|2026-12-22|3": 24632,
  "Montenegro|Hotel Dapcevic|2027-01-25|3": 24443,
  "Montenegro|Hotel Moskva|2027-01-25|3": 38584,
  "Montenegro|Hotel Dapcevic|2027-01-25|4": 24442,
@@ -97,5 +92,7 @@
  "Montenegro|Hotel Del Medio|2027-01-28|5": 38140,
  "Montenegro|Hotel Imperial Conference & Spa|2027-01-29|3": 32591,
  "Montenegro|Hotel Del Medio|2027-01-30|4": 38168,
- "Montenegro|Hotel Del Medio|2027-01-07|3": 38167
+ "Montenegro|Hotel Del Medio|2027-01-07|3": 38167,
+ "Montenegro|Hotel Del Medio|2027-01-14|7": 33973,
+ "Montenegro|Hotel Del Medio|2027-01-22|7": 33973
 }
