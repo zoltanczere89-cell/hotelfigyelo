@@ -352,5 +352,19 @@
     ]
    }
   ]
+ ],
+ "CROPS SUITES": [
+  [
+   4,
+   "HER",
+   {
+    "name": "Heraklion International Nikos Kazantzakis Airport",
+    "lat": 35.339699,
+    "lon": 25.1803,
+    "from": [
+     "DEB"
+    ]
+   }
+  ]
  ]
 }

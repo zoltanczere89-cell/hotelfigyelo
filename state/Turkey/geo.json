@@ -901,5 +901,20 @@
   ]
  ],
  "Pars Palas Hotel": [],
- "Şanlıurfa La Riva Konakları": []
+ "Şanlıurfa La Riva Konakları": [],
+ "Let'stay Marine Homes Hotel & Suites": [
+  [
+   4,
+   "AYT",
+   {
+    "name": "Antalya International Airport",
+    "lat": 36.898701,
+    "lon": 30.800501,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ]
 }

@@ -393,5 +393,20 @@
   ]
  ],
  "Casa Soure": [],
- "Formosa 178 by Guestify": null
+ "Formosa 178 by Guestify": null,
+ "Eurostars Porto Douro": [
+  [
+   13,
+   "OPO",
+   {
+    "name": "Francisco de Sá Carneiro Airport",
+    "lat": 41.2481002808,
+    "lon": -8.68138980865,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ],
+ "Alegria by The Haus - Lisbon": null
 }
