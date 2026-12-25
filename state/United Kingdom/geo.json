@@ -502,5 +502,19 @@
    }
   ]
  ],
- "Second Nature Southampton": []
+ "Second Nature Southampton": [],
+ "YHA Malham": [
+  [
+   39,
+   "LBA",
+   {
+    "name": "Leeds Bradford Airport",
+    "lat": 53.865898,
+    "lon": -1.66057,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
 }
