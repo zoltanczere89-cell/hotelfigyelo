@@ -182,5 +182,19 @@
     ]
    }
   ]
+ ],
+ "Apart-hotel Happy Life": [
+  [
+   10,
+   "ALC",
+   {
+    "name": "Alicante-Elche Miguel Hernández Airport",
+    "lat": 38.2822,
+    "lon": -0.558156,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }

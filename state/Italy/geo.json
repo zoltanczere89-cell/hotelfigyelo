@@ -245,5 +245,20 @@
  "Pietre Gemelle Resort": [],
  "Agriturismo La Ginestra.": null,
  "Agriturismo Su Birde": [],
- "Hotel Presidente": null
+ "Hotel Presidente": null,
+ "Numa Florence Palazzo San Niccolò": null,
+ "AMURI ROOM&SUITE": [
+  [
+   24,
+   "PMO",
+   {
+    "name": "Falcone–Borsellino Airport",
+    "lat": 38.175999,
+    "lon": 13.091,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
 }
