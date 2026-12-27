@@ -919,5 +919,32 @@
  ],
  "Mir Emir hotel": null,
  "Sabırlar City Suites Hotel": [],
- "Pegasos Cave Suite": []
+ "Pegasos Cave Suite": [],
+ "Taksim La Marino": [
+  [
+   32,
+   "SAW",
+   {
+    "name": "Istanbul Sabiha Gökçen International Airport",
+    "lat": 40.898602,
+    "lon": 29.3092,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   34,
+   "IST",
+   {
+    "name": "İstanbul Airport",
+    "lat": 41.274874,
+    "lon": 28.732136,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ]
 }
