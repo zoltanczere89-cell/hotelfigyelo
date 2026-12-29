@@ -198,5 +198,20 @@
   ]
  ],
  "Casa Goris": [],
- "Casual Ilbira Granada": []
+ "Casual Ilbira Granada": [],
+ "La Casa del Vino": [
+  [
+   46,
+   "BCN",
+   {
+    "name": "Josep Tarradellas Barcelona-El Prat Airport",
+    "lat": 41.2971,
+    "lon": 2.07846,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ]
 }
