@@ -517,5 +517,44 @@
    }
   ]
  ],
- "The Bridge Hotel Brandon": []
+ "The Bridge Hotel Brandon": [],
+ "Savoy Hotel": [
+  [
+   24,
+   "LHR",
+   {
+    "name": "London Heathrow Airport",
+    "lat": 51.470748,
+    "lon": -0.459909,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   40,
+   "LGW",
+   {
+    "name": "London Gatwick Airport",
+    "lat": 51.148744,
+    "lon": -0.185739,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   44,
+   "LTN",
+   {
+    "name": "London Luton Airport",
+    "lat": 51.874699,
+    "lon": -0.368333,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ]
 }

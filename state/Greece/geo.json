@@ -366,5 +366,21 @@
     ]
    }
   ]
+ ],
+ "Limneon Resort & Spa": [],
+ "Sezame": null,
+ "Hestia - Romvis 9": [
+  [
+   19,
+   "ATH",
+   {
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "lat": 37.936401,
+    "lon": 23.9445,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }

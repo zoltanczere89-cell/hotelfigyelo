@@ -948,5 +948,33 @@
   ]
  ],
  "SORAL APART OTEL": [],
- "Alanya Cleopatra king apart": []
+ "Alanya Cleopatra king apart": [],
+ "Dufa Bungalow Otel": [],
+ "Golden River Hotel by Continent": [
+  [
+   9,
+   "IST",
+   {
+    "name": "İstanbul Airport",
+    "lat": 41.274874,
+    "lon": 28.732136,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ],
+  [
+   59,
+   "SAW",
+   {
+    "name": "Istanbul Sabiha Gökçen International Airport",
+    "lat": 40.898602,
+    "lon": 29.3092,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
+ ]
 }
