@@ -227,5 +227,20 @@
  ],
  "Göbel's Hotel Quellenhof": [],
  "ARCOTEL HafenCity Dresden": [],
- "Driehof LandGut & Residenz": null
+ "Driehof LandGut & Residenz": null,
+ "Best Western Plus Hotel ERB": [
+  [
+   23,
+   "MUC",
+   {
+    "name": "Munich Airport",
+    "lat": 48.353802,
+    "lon": 11.7861,
+    "from": [
+     "BUD",
+     "DEB"
+    ]
+   }
+  ]
+ ]
 }

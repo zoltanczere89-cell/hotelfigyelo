@@ -198,5 +198,31 @@
     ]
    }
   ]
+ ],
+ "Boutique Hotel Vela": [
+  [
+   35,
+   "TGD",
+   {
+    "name": "Podgorica Airport / Podgorica Golubovci Airbase",
+    "lat": 42.359402,
+    "lon": 19.2519,
+    "from": [
+     "BUD"
+    ]
+   }
+  ],
+  [
+   56,
+   "DBV",
+   {
+    "name": "Dubrovnik Ruđer Bošković Airport",
+    "lat": 42.562247,
+    "lon": 18.265543,
+    "from": [
+     "BUD"
+    ]
+   }
+  ]
  ]
 }

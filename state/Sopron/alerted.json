@@ -123,7 +123,7 @@
  "Sopron|Hotel Fagus|2027-03-17|3": 46837,
  "Sopron|Hotel Fagus|2027-03-17|4": 46837,
  "Sopron|Hotel Fagus|2027-03-18|3": 46837,
- "Sopron|Hotel Fagus|2027-01-11|3": 49695,
+ "Sopron|Hotel Fagus|2027-01-11|3": 49473,
  "Sopron|Hotel Fagus|2027-01-18|3": 49210,
  "Sopron|Hotel Fagus|2027-01-11|4": 49695,
  "Sopron|Hotel Fagus|2027-01-10|4": 49695,
@@ -142,5 +142,6 @@
  "Sopron|Hotel Palatinus|2027-01-08|7": 25679,
  "Sopron|Hotel Palatinus|2027-01-09|3": 26012,
  "Sopron|Hotel Fagus|2027-01-10|3": 49604,
- "Sopron|Hotel Fagus|2027-01-19|4": 43588
+ "Sopron|Hotel Fagus|2027-01-19|4": 43588,
+ "Sopron|Hotel Palatinus|2027-01-10|3": 26320
 }

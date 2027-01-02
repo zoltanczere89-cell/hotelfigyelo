@@ -156,7 +156,7 @@
  "Austria|Citadines Danube Vienna|2027-01-25|3": 38057,
  "Austria|Citadines Danube Vienna|2027-01-19|5": 39193,
  "Austria|Citadines Danube Vienna|2027-01-08|6": 44805,
- "Austria|Citadines Danube Vienna|2027-01-17|5": 40149,
+ "Austria|Citadines Danube Vienna|2027-01-17|5": 39771,
  "Austria|Hotel Panoramahof Loipersdorf|2027-01-17|5": 46291,
  "Austria|Altstadthotel Weisse Taube|2027-01-17|5": 49284,
  "Austria|Citadines Danube Vienna|2027-01-08|7": 45358,
@@ -216,7 +216,7 @@
  "Austria|Vayalen Boutiquehotel Vienna|2027-01-16|3": 48729,
  "Austria|Hotel Panoramahof Loipersdorf|2027-01-15|6": 44418,
  "Austria|Citadines Danube Vienna|2027-01-15|6": 41457,
- "Austria|Hotel Panoramahof Loipersdorf|2027-01-16|6": 44298,
+ "Austria|Hotel Panoramahof Loipersdorf|2027-01-16|6": 44189,
  "Austria|Citadines Danube Vienna|2027-01-16|6": 41511,
  "Austria|Hotel & Restaurant Kreuz Pfunds|2027-01-19|3": 46227,
  "Austria|Citadines Danube Vienna|2027-01-19|3": 41616,
@@ -257,7 +257,7 @@
  "Austria|Hotel & Restaurant Kreuz Pfunds|2027-01-18|4": 43935,
  "Austria|Hotel & Restaurant Kreuz Pfunds|2027-01-18|3": 45904,
  "Austria|Hotel & Restaurant Kreuz Pfunds|2027-01-17|6": 42452,
- "Austria|Hotel & Restaurant Kreuz Pfunds|2027-01-17|5": 43250,
+ "Austria|Hotel & Restaurant Kreuz Pfunds|2027-01-17|5": 42805,
  "Austria|Hotel Panoramahof Loipersdorf|2027-01-06|6": 44648,
  "Austria|Citadines Danube Vienna|2027-01-06|6": 43193,
  "Austria|JUFA Hotel & Restaurant Bad Radkersburg|2027-01-06|6": 46425,
@@ -338,5 +338,7 @@
  "Austria|Citadines Danube Vienna|2027-02-08|4": 42697,
  "Austria|LANDGUT RIEGERBAUER|2027-02-09|3": 35913,
  "Austria|Citadines Danube Vienna|2027-02-09|3": 42697,
- "Austria|Citadines Danube Vienna|2027-02-10|3": 42697
+ "Austria|Citadines Danube Vienna|2027-02-10|3": 42697,
+ "Austria|Hotel & Restaurant Kreuz Pfunds|2027-07-11|5": 42805,
+ "Austria|Hotel & Restaurant Kreuz Pfunds|2027-07-11|6": 42017
 }
